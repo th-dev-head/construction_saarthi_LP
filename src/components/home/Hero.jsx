@@ -1,3 +1,4 @@
+"use client";
 import React, { useState, useEffect } from "react";
 import Button from "../common/Button";
 import heroBg from "../../assets/icon/Hero.svg";
@@ -172,25 +173,25 @@ const Hero = ({ scrollToSection }) => {
         <div className="bg-[#F9F4EE] rounded-[20px] p-7 border border-[#F4EEE6] overflow-hidden grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0">
           {/* Stat 1 */}
           <div className="text-center flex flex-col justify-center relative">
-            <h3 className="text-xl md:text-[25px] font-semibold text-[#060C12] tracking-tight">90%</h3>
+            <h3 className="text-xl md:text-[25px] font-semibold text-[#060C12] tracking-tight">All-in-One</h3>
             <p className="text-[12px] lg:text-[16px] text-[#121510] font-medium opacity-80">
-              Time Saved
+              Site Tracking
             </p>
           </div>
 
           {/* Stat 2 */}
           <div className="text-center flex flex-col justify-center border-l border-[#E5DED5]">
-            <h3 className="text-xl md:text-[25px] font-semibold text-[#060C12] tracking-tight">Zero</h3>
+            <h3 className="text-xl md:text-[25px] font-semibold text-[#060C12] tracking-tight">Free Tools</h3>
             <p className="text-[12px] lg:text-[16px] text-[#121510] font-medium opacity-80">
-              Manual Errors
+              & Guides
             </p>
           </div>
 
           {/* Stat 3 */}
           <div className="text-center flex flex-col justify-center md:border-l border-[#E5DED5]">
-            <h3 className="text-xl md:text-[25px] font-semibold text-[#060C12] tracking-tight">AI-First</h3>
+            <h3 className="text-xl md:text-[25px] font-semibold text-[#060C12] tracking-tight">AI-Assisted</h3>
             <p className="text-[12px] lg:text-[16px] text-[#121510] font-medium opacity-80">
-              Intelligence
+              Workflows
             </p>
           </div>
 

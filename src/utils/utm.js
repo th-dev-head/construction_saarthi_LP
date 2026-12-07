@@ -50,7 +50,7 @@ export const captureUTMParameters = () => {
  */
 export const trackVisit = async (utm_data) => {
   try {
-    const baseUrl = import.meta.env.VITE_API_BASE_URL;
+    const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || "";
     if (!baseUrl) return;
 
     await fetch(`${baseUrl}/api/leads/save`, {

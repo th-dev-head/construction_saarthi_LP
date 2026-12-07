@@ -1,3 +1,4 @@
+"use client";
 import React, { useEffect } from "react";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
@@ -528,6 +529,35 @@ const PrivacyPolicy = () => {
               <p className="text-foreground mb-4">
                 You are advised to review this Privacy Policy periodically for any changes. Changes
                 to this Privacy Policy are effective when they are posted on this page.
+              </p>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="text-3xl font-bold text-foreground mb-4 mt-8">
+                Analytics and Advertising (Google AdSense)
+              </h2>
+              <p className="text-foreground mb-4">
+                We use Google Tag Manager, Meta Pixel, and Cloudflare Web Analytics to understand
+                how visitors use our website and improve our content and free tools.
+              </p>
+              <p className="text-foreground mb-4">
+                We also integrate Google AdSense to serve advertisements on eligible public pages.
+                Third-party vendors, including Google, use cookies to serve ads based on a user's
+                prior visits to this website or other websites. Google's use of advertising cookies
+                enables it and its partners to serve ads based on your visit to our site and/or
+                other sites on the Internet.
+              </p>
+              <p className="text-foreground mb-4">
+                You may opt out of personalized advertising by visiting{" "}
+                <a
+                  href="https://www.google.com/settings/ads"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline"
+                >
+                  Google Ads Settings
+                </a>
+                .
               </p>
             </section>
 
