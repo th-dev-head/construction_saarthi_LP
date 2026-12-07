@@ -2,10 +2,10 @@
 import React, { useState, useEffect } from "react";
 import Button from "../common/Button";
 import heroBg from "../../assets/icon/Hero.svg";
-import IndiaFlag from "../../assets/icon/flag.png";
-import AvatarImg from "../../assets/icon/HeroAvtar.png";
-import appleLogo from "../../assets/icon/Apple.png";
-import playStoreLogo from "../../assets/icon/Playstore.png";
+import IndiaFlag from "../../assets/icon/flag.webp";
+import AvatarImg from "../../assets/icon/HeroAvtar.webp";
+import appleLogo from "../../assets/icon/Apple.webp";
+import playStoreLogo from "../../assets/icon/Playstore.webp";
 
 import { trackEvent } from "../../utils/pixel";
 
@@ -36,6 +36,8 @@ const Hero = ({ scrollToSection }) => {
         <img
           src={heroBg}
           alt="Construction Site Background"
+          fetchPriority="high"
+          decoding="async"
           className="w-full h-full object-cover"
         />
       </div>
@@ -45,6 +47,9 @@ const Hero = ({ scrollToSection }) => {
         <img
           src={AvatarImg}
           alt="Construction Worker"
+          width={850}
+          height={1202}
+          fetchPriority="high"
           className="w-full h-auto object-contain object-bottom"
         />
       </div>
@@ -202,7 +207,7 @@ const Hero = ({ scrollToSection }) => {
               <p className="text-[12px] lg:text-[16px] text-[#121510] font-medium opacity-80">
                 Built For
               </p>
-              <img src={IndiaFlag} alt="India" className="w-5 h-5 lg:w-7 lg:h-7 object-contain" />
+              <img src={IndiaFlag} alt="India" width={28} height={28} className="w-5 h-5 lg:w-7 lg:h-7 object-contain" />
             </div>
           </div>
         </div>

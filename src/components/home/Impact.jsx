@@ -1,7 +1,7 @@
 import React from "react";
-import calcIcon from "../../assets/icon/Calculation.png";
+import calcIcon from "../../assets/icon/Calculation.webp";
 import inventoryIcon from "../../assets/icon/Inventoryy.svg";
-import recedencyImage from "../../assets/icon/Smartt.png";
+import recedencyImage from "../../assets/icon/Smartt.webp";
 
 const Impact = () => {
   return (
@@ -33,6 +33,9 @@ const Impact = () => {
               <img
                 src={recedencyImage}
                 alt="Dashboard Preview"
+                width={650}
+                height={558}
+                loading="lazy"
                 className="max-h-full w-full object-contain "
               />
             </div>
@@ -55,6 +58,9 @@ const Impact = () => {
               <img
                 src={calcIcon}
                 alt="Calculator Preview"
+                width={650}
+                height={560}
+                loading="lazy"
                 className="max-h-full w-full object-contain "
               />
             </div>
@@ -77,6 +83,9 @@ const Impact = () => {
               <img
                 src={inventoryIcon}
                 alt="Inventory Preview"
+                width={320}
+                height={220}
+                loading="lazy"
                 className="max-h-full w-full object-contain"
               />
             </div>

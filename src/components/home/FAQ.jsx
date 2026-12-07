@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import faql from "../../assets/icon/Faqq.png";
+import faql from "../../assets/icon/Faqq.webp";
 
 const faqs = [
   {
@@ -60,6 +60,9 @@ const FAQ = () => {
             <img
               src={faql}
               alt="FAQ Illustration"
+              width={930}
+              height={830}
+              loading="lazy"
               className="w-full max-w-full md:max-w-full 2xl:max-w-full rounded-2xl object-contain"
             />
           </div>

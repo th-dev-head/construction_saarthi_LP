@@ -3,8 +3,8 @@ import React, { useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import Button from "../common/Button";
 import logo from "../../assets/icon/Cslogo.svg";
-import appleLogo from "../../assets/icon/Apple.png";
-import playStoreLogo from "../../assets/icon/Playstore.png";
+import appleLogo from "../../assets/icon/Apple.webp";
+import playStoreLogo from "../../assets/icon/Playstore.webp";
 import { trackEvent } from "../../utils/pixel";
 
 const Header = () => {
@@ -110,6 +110,8 @@ const Header = () => {
             <img
               src={logo}
               alt="Construction Saarthi Logo"
+              width={32}
+              height={32}
               className="h-6 w-auto lg:h-8"
             />
             <span className="hidden min-[330px]:inline-block font-bold text-[#060C12] text-xs sm:text-sm lg:text-md whitespace-nowrap">
@@ -163,6 +165,8 @@ const Header = () => {
               <img
                 src={deviceType === "ios" ? appleLogo : playStoreLogo}
                 alt={deviceType === "ios" ? "App Store" : "Play Store"}
+                width={20}
+                height={20}
                 className="w-5 h-5 object-contain"
               />
               <div className="flex flex-col items-start leading-[1.0]">
