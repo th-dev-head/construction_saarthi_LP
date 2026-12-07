@@ -19,7 +19,7 @@ const Features = () => {
 
           {/* Heading */}
           <h2 className=" font-semibold text-2xl 2xl:text-5xl md:text-3xl max-[360px]:text-lg leading-snug">
-            AI That Actually Works ooooon{" "}
+            AI That Actually Works on{" "}
             <span className="text-[#B02E0C]">Construction Sites</span>
           </h2>
 
