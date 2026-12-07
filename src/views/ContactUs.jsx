@@ -6,6 +6,7 @@ import Footer from "../components/layout/Footer";
 import SEOHead from "../components/common/SEOHead";
 import Breadcrumbs from "../components/common/Breadcrumbs";
 import Button from "../components/common/Button";
+import CustomSelect from "../components/common/CustomSelect";
 
 const ContactUs = () => {
   const [formData, setFormData] = useState({
@@ -226,23 +227,25 @@ const ContactUs = () => {
                   >
                     Subject
                   </label>
-                  <select
+                  <CustomSelect
                     id="contact-subject"
                     value={formData.subject}
                     onChange={(e) =>
                       setFormData({ ...formData, subject: e.target.value })
                     }
-                    className="w-full rounded-xl border border-[#D8D0C5] px-4 py-2.5 text-sm text-[#060C12] bg-white focus:outline-none focus:border-[#B02E0C]"
-                  >
-                    <option value="General Inquiry">General Inquiry</option>
-                    <option value="Product Support">
-                      ConstructionSaarthi App Support
-                    </option>
-                    <option value="Calculator or Article Feedback">
-                      Calculator or Article Feedback
-                    </option>
-                    <option value="Privacy or Legal">Privacy or Legal</option>
-                  </select>
+                    options={[
+                      { value: "General Inquiry", label: "General Inquiry" },
+                      {
+                        value: "Product Support",
+                        label: "ConstructionSaarthi App Support",
+                      },
+                      {
+                        value: "Calculator or Article Feedback",
+                        label: "Calculator or Article Feedback",
+                      },
+                      { value: "Privacy or Legal", label: "Privacy or Legal" },
+                    ]}
+                  />
                 </div>
 
                 <div>

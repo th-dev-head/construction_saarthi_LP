@@ -6,6 +6,7 @@ import Footer from "../components/layout/Footer";
 import SEOHead from "../components/common/SEOHead";
 import Breadcrumbs from "../components/common/Breadcrumbs";
 import Button from "../components/common/Button";
+import CustomSelect from "../components/common/CustomSelect";
 import {
   CONCRETE_MIXES,
   COST_TIERS,
@@ -321,16 +322,16 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="c-unit" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Dimension Unit
                     </label>
-                    <select
+                    <CustomSelect
                       id="c-unit"
                       value={cUnit}
                       onChange={(e) => setCUnit(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="m">Metres (m)</option>
-                      <option value="ft">Feet (ft)</option>
-                      <option value="mm">Millimetres (mm)</option>
-                    </select>
+                      options={[
+                        { value: "m", label: "Metres (m)" },
+                        { value: "ft", label: "Feet (ft)" },
+                        { value: "mm", label: "Millimetres (mm)" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="c-len" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -381,18 +382,15 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="c-grade" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Concrete Mix Grade
                     </label>
-                    <select
+                    <CustomSelect
                       id="c-grade"
                       value={cGrade}
                       onChange={(e) => setCGrade(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      {Object.entries(CONCRETE_MIXES).map(([key, val]) => (
-                        <option key={key} value={key}>
-                          {val.label}
-                        </option>
-                      ))}
-                    </select>
+                      options={Object.entries(CONCRETE_MIXES).map(([key, val]) => ({
+                        value: key,
+                        label: val.label,
+                      }))}
+                    />
                   </div>
                   <div>
                     <label htmlFor="c-waste" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -418,32 +416,29 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="s-dia" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Bar Diameter (mm)
                     </label>
-                    <select
+                    <CustomSelect
                       id="s-dia"
                       value={sDia}
                       onChange={(e) => setSDia(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      {[6, 8, 10, 12, 16, 20, 25, 32].map((d) => (
-                        <option key={d} value={d}>
-                          {d} mm
-                        </option>
-                      ))}
-                    </select>
+                      options={[6, 8, 10, 12, 16, 20, 25, 32].map((d) => ({
+                        value: String(d),
+                        label: `${d} mm`,
+                      }))}
+                    />
                   </div>
                   <div>
                     <label htmlFor="s-unit" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Length Unit
                     </label>
-                    <select
+                    <CustomSelect
                       id="s-unit"
                       value={sUnit}
                       onChange={(e) => setSUnit(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="m">Metres (m)</option>
-                      <option value="ft">Feet (ft)</option>
-                    </select>
+                      options={[
+                        { value: "m", label: "Metres (m)" },
+                        { value: "ft", label: "Feet (ft)" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="s-len" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -484,15 +479,15 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="b-unit" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Wall Unit
                     </label>
-                    <select
+                    <CustomSelect
                       id="b-unit"
                       value={bUnit}
                       onChange={(e) => setBUnit(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="m">Metres (m)</option>
-                      <option value="ft">Feet (ft)</option>
-                    </select>
+                      options={[
+                        { value: "m", label: "Metres (m)" },
+                        { value: "ft", label: "Feet (ft)" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="b-len" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -528,15 +523,15 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="b-thk" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Wall Thickness
                     </label>
-                    <select
+                    <CustomSelect
                       id="b-thk"
                       value={bThk}
                       onChange={(e) => setBThk(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="115">115 mm (4.5 in Half-Brick)</option>
-                      <option value="230">230 mm (9 in Full-Brick)</option>
-                    </select>
+                      options={[
+                        { value: "115", label: "115 mm (4.5 in Half-Brick)" },
+                        { value: "230", label: "230 mm (9 in Full-Brick)" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="b-open" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -591,21 +586,21 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="cost-unit" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Area Unit
                     </label>
-                    <select
+                    <CustomSelect
                       id="cost-unit"
                       value={costUnit}
                       onChange={(e) => setCostUnit(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="sqft">Square Feet (sq. ft.)</option>
-                      <option value="sqm">Square Metres (sq. m.)</option>
-                    </select>
+                      options={[
+                        { value: "sqft", label: "Square Feet (sq. ft.)" },
+                        { value: "sqm", label: "Square Metres (sq. m.)" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="cost-tier" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Specification Tier
                     </label>
-                    <select
+                    <CustomSelect
                       id="cost-tier"
                       value={costTier}
                       onChange={(e) => {
@@ -615,14 +610,11 @@ const CalculatorPage = ({ slug }) => {
                           setCostRate(String(COST_TIERS[t].defaultRateSqFt));
                         }
                       }}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      {Object.entries(COST_TIERS).map(([key, val]) => (
-                        <option key={key} value={key}>
-                          {val.label}
-                        </option>
-                      ))}
-                    </select>
+                      options={Object.entries(COST_TIERS).map(([key, val]) => ({
+                        value: key,
+                        label: val.label,
+                      }))}
+                    />
                   </div>
                   <div>
                     <label htmlFor="cost-rate" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -663,15 +655,15 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="p-unit" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Area Unit
                     </label>
-                    <select
+                    <CustomSelect
                       id="p-unit"
                       value={pUnit}
                       onChange={(e) => setPUnit(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="sqm">Square Metres (sq. m.)</option>
-                      <option value="sqft">Square Feet (sq. ft.)</option>
-                    </select>
+                      options={[
+                        { value: "sqm", label: "Square Metres (sq. m.)" },
+                        { value: "sqft", label: "Square Feet (sq. ft.)" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="p-area" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -692,32 +684,32 @@ const CalculatorPage = ({ slug }) => {
                     <label htmlFor="p-thk" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Plaster Thickness
                     </label>
-                    <select
+                    <CustomSelect
                       id="p-thk"
                       value={pThk}
                       onChange={(e) => setPThk(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="12">12 mm (Internal Wall)</option>
-                      <option value="15">15 mm (Rough / External)</option>
-                      <option value="20">20 mm (Double Coat External)</option>
-                    </select>
+                      options={[
+                        { value: "12", label: "12 mm (Internal Wall)" },
+                        { value: "15", label: "15 mm (Rough / External)" },
+                        { value: "20", label: "20 mm (Double Coat External)" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="p-ratio" className="block text-sm font-medium text-[#2D2D2D] mb-1">
                       Mortar Ratio (Cement : Sand)
                     </label>
-                    <select
+                    <CustomSelect
                       id="p-ratio"
                       value={pRatio}
                       onChange={(e) => setPRatio(e.target.value)}
-                      className="w-full rounded-xl border border-[#D8D0C5] px-3 py-2.5 text-sm bg-white"
-                    >
-                      <option value="1:3">1 : 3</option>
-                      <option value="1:4">1 : 4</option>
-                      <option value="1:5">1 : 5</option>
-                      <option value="1:6">1 : 6</option>
-                    </select>
+                      options={[
+                        { value: "1:3", label: "1 : 3" },
+                        { value: "1:4", label: "1 : 4" },
+                        { value: "1:5", label: "1 : 5" },
+                        { value: "1:6", label: "1 : 6" },
+                      ]}
+                    />
                   </div>
                   <div>
                     <label htmlFor="p-waste" className="block text-sm font-medium text-[#2D2D2D] mb-1">
@@ -770,7 +762,9 @@ const CalculatorPage = ({ slug }) => {
                     </div>
                     <div className="bg-white rounded-xl p-4 border border-[#E9E2D8]">
                       <p className="text-xs text-[#5F5F5F]">Cement (50 kg bags)</p>
-                      <p className="text-lg font-bold text-[#B02E0C]">{result.cementBags} bags</p>
+                      <p className="text-lg font-bold text-[#B02E0C]">
+                        {result.cementBags} {result.cementBags === 1 ? "bag" : "bags"}
+                      </p>
                       <p className="text-xs text-[#5F5F5F]">({result.cementKg} kg)</p>
                     </div>
                     <div className="bg-white rounded-xl p-4 border border-[#E9E2D8]">
@@ -910,7 +904,9 @@ const CalculatorPage = ({ slug }) => {
                     </div>
                     <div className="bg-white rounded-xl p-4 border border-[#E9E2D8]">
                       <p className="text-xs text-[#5F5F5F]">Cement (50 kg bags)</p>
-                      <p className="text-lg font-bold text-[#B02E0C]">{result.cementBags} bags</p>
+                      <p className="text-lg font-bold text-[#B02E0C]">
+                        {result.cementBags} {result.cementBags === 1 ? "bag" : "bags"}
+                      </p>
                       <p className="text-xs text-[#5F5F5F]">({result.cementKg} kg)</p>
                     </div>
                     <div className="bg-white rounded-xl p-4 border border-[#E9E2D8]">
