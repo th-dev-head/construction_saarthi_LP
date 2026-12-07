@@ -1,5 +1,6 @@
+"use client";
 import React, { useState } from "react";
-import { useNavigate, useLocation } from "react-router-dom";
+import { useRouter, usePathname } from "next/navigation";
 import Button from "../common/Button";
 import logo from "../../assets/icon/Cslogo.svg";
 import appleLogo from "../../assets/icon/Apple.png";
@@ -9,9 +10,9 @@ import { trackEvent } from "../../utils/pixel";
 const Header = () => {
   const [activeItem, setActiveItem] = useState("Home");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const navigate = useNavigate();
-  const location = useLocation();
-  const isHomePage = location.pathname === "/";
+  const router = useRouter();
+  const pathname = usePathname();
+  const isHomePage = pathname === "/";
   const [deviceType, setDeviceType] = useState("android");
 
   // OS detection for mobile download link
@@ -25,43 +26,37 @@ const Header = () => {
   }, []);
 
   const navItems = [
-    { label: "Home", id: "home" },
-    { label: "Features", id: "features" },
-    { label: "Impact", id: "impact" },
-    { label: "Download App", id: "download" },
+    { label: "Home", path: "/" },
+    { label: "Resources", path: "/resources" },
+    { label: "Free Tools", path: "/tools" },
+    { label: "About Us", path: "/about-us" },
+    { label: "Contact Us", path: "/contact-us" },
   ];
 
-  // Sync active item with location state (for cross-page navigation)
+  // Sync active item with current route
   React.useEffect(() => {
-    if (isHomePage) {
-      if (location.state?.scrollTo) {
-        const item = navItems.find((i) => i.id === location.state.scrollTo);
-        if (item) setActiveItem(item.label);
-      } else if (window.scrollY < 100) {
-        setActiveItem("Home");
-      }
+    if (pathname === "/") {
+      setActiveItem("Home");
+    } else if (pathname.startsWith("/resources")) {
+      setActiveItem("Resources");
+    } else if (pathname.startsWith("/tools")) {
+      setActiveItem("Free Tools");
+    } else if (pathname.startsWith("/about-us")) {
+      setActiveItem("About Us");
+    } else if (pathname.startsWith("/contact-us")) {
+      setActiveItem("Contact Us");
     } else {
       setActiveItem("");
     }
-  }, [location, isHomePage]);
+  }, [pathname]);
 
-  const handleNavigation = (e, id) => {
+  const handleNavigation = (e, item) => {
     e.preventDefault();
-
-    const item = navItems.find((i) => i.id === id);
-    if (item) setActiveItem(item.label);
-
-    if (isHomePage) {
-      if (id === "home") {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      } else {
-        const element = document.getElementById(id);
-        if (element) {
-          element.scrollIntoView({ behavior: "smooth" });
-        }
-      }
+    setActiveItem(item.label);
+    if (item.path === "/" && isHomePage) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
     } else {
-      navigate("/", { state: { scrollTo: id } });
+      router.push(item.path);
     }
     setIsMenuOpen(false);
   };
@@ -110,7 +105,7 @@ const Header = () => {
           {/* Logo & Brand */}
           <div
             className="flex items-center gap-2 cursor-pointer lg:order-none"
-            onClick={(e) => handleNavigation(e, "home")}
+            onClick={(e) => handleNavigation(e, navItems[0])}
           >
             <img
               src={logo}
@@ -123,19 +118,19 @@ const Header = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-2">
+          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
             {navItems.map((item) => {
-              const isActive = isHomePage && activeItem === item.label;
+              const isActive = activeItem === item.label;
 
               return (
                 <a
                   key={item.label}
-                  href={`#${item.id}`}
-                  onClick={(e) => handleNavigation(e, item.id)}
+                  href={item.path}
+                  onClick={(e) => handleNavigation(e, item)}
                   className={`
-                    flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-medium
+                    flex items-center gap-2 px-3 xl:px-4 py-1.5 rounded-full text-sm font-medium whitespace-nowrap
                     transition-all duration-200
-                    ${isActive ? "bg-[#F9F6F3] text-black" : "text-[#5F5F5F]"}
+                    ${isActive ? "bg-[#F9F6F3] text-black" : "text-[#5F5F5F] hover:text-black"}
                   `}
                 >
                   <span
@@ -220,12 +215,12 @@ const Header = () => {
                 {navItems.map((item) => (
                   <a
                     key={item.label}
-                    href={`#${item.id}`}
-                    onClick={(e) => handleNavigation(e, item.id)}
+                    href={item.path}
+                    onClick={(e) => handleNavigation(e, item)}
                     className={`
                       px-4 py-3 rounded-xl text-sm font-medium transition-colors
                       ${
-                        isHomePage && activeItem === item.label
+                        activeItem === item.label
                           ? "bg-[#F9F6F3] text-black"
                           : "text-[#5F5F5F] hover:bg-gray-50"
                       }

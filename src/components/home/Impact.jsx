@@ -11,7 +11,7 @@ const Impact = () => {
         <div className="text-center space-y-2">
           <div className="inline-flex items-center gap-2 px-4 py-1 bg-[#E9E2D8] rounded-full text-xs 2xl:text-lg font-medium max-[380px]:text-[9px] max-[380px]:px-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#B02E0C]" />
-            Clear positioning + local relevance + authority
+            Built for Contractors & Civil Engineers
           </div>
 
           <h2 className="font-semibold text-2xl 2xl:text-5xl md:text-3xl max-[360px]:text-lg leading-snug">
@@ -20,8 +20,8 @@ const Impact = () => {
           </h2>
 
           <p className="text-sm 2xl:text-[16px] max-w-2xl 2xl:max-w-3xl mx-auto max-[360px]:text-xs leading-relaxed">
-            India's first AI-powered assistant designed specifically for
-            contractors & builders.
+            An AI-assisted construction management workspace designed specifically
+            for contractors, builders, and site teams.
           </p>
         </div>
 

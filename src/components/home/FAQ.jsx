@@ -1,3 +1,4 @@
+"use client";
 import React, { useState } from "react";
 import faql from "../../assets/icon/Faqq.png";
 

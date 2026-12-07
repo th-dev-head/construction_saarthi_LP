@@ -1,3 +1,4 @@
+"use client";
 import React, { useRef, useEffect, useState } from "react";
 import downloadImg from "../../assets/icon/Download.png";
 import appleLogo from "../../assets/icon/Apple.png";

@@ -1,3 +1,4 @@
+"use client";
 import React, { useEffect } from "react";
 import logo from "../../assets/icon/Csmodel.png";
 

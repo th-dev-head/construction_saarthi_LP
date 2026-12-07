@@ -1,3 +1,4 @@
+"use client";
 import React, { useState } from "react";
 import cpIcon from "../../assets/icon/Cp.svg";
 import tdIcon from "../../assets/icon/Td.svg";
