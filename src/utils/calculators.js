@@ -23,6 +23,11 @@ export function roundTo(value, decimals = 2) {
   return Math.round((value + Number.EPSILON) * factor) / factor;
 }
 
+export function roundVolume(value) {
+  if (value > 0 && value < 0.001) return roundTo(value, 6);
+  return roundTo(value, 3);
+}
+
 export const CONCRETE_MIXES = {
   M15: { label: "M15 (1 : 2 : 4)", parts: [1, 2, 4] },
   M20: { label: "M20 (1 : 1.5 : 3)", parts: [1, 1.5, 3] },
@@ -71,17 +76,17 @@ export function calculateConcrete({
   const aggregateVolumeM3 = (aPart / sumParts) * dryVolumeWithWasteM3;
 
   return {
-    wetVolumeM3: roundTo(wetVolumeM3, 3),
-    dryVolumeBaseM3: roundTo(dryVolumeBaseM3, 3),
-    dryVolumeWithWasteM3: roundTo(dryVolumeWithWasteM3, 3),
-    cementVolumeM3: roundTo(cementVolumeM3, 3),
-    cementKg: roundTo(cementKg, 1),
+    wetVolumeM3: roundVolume(wetVolumeM3),
+    dryVolumeBaseM3: roundVolume(dryVolumeBaseM3),
+    dryVolumeWithWasteM3: roundVolume(dryVolumeWithWasteM3),
+    cementVolumeM3: roundVolume(cementVolumeM3),
+    cementKg: roundTo(cementKg, cementKg < 1 ? 4 : 1),
     cementBags: Math.ceil(cementBags),
     cementBagsExact: roundTo(cementBags, 2),
-    sandVolumeM3: roundTo(sandVolumeM3, 3),
-    sandCft: roundTo(sandVolumeM3 * 35.3147, 2),
-    aggregateVolumeM3: roundTo(aggregateVolumeM3, 3),
-    aggregateCft: roundTo(aggregateVolumeM3 * 35.3147, 2),
+    sandVolumeM3: roundVolume(sandVolumeM3),
+    sandCft: roundTo(sandVolumeM3 * 35.3147, sandVolumeM3 < 0.001 ? 4 : 2),
+    aggregateVolumeM3: roundVolume(aggregateVolumeM3),
+    aggregateCft: roundTo(aggregateVolumeM3 * 35.3147, aggregateVolumeM3 < 0.001 ? 4 : 2),
     mixLabel: mix.label,
     sumParts,
     dryFactor: factor,
