@@ -13,7 +13,7 @@ const Footer = () => {
           {/* Logo & Contact Info */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-2">
-              <img src={logo} alt="Construction Saarthi" className="h-7" />
+              <img src={logo} alt="Construction Saarthi" width={28} height={28} className="h-7 w-auto" />
               <span className="font-bold text-lg 2xl:text-2xl text-[#2D2D2D]">
                 ConstructionSaarthi
               </span>

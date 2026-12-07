@@ -1,5 +1,5 @@
 import React from "react";
-import siteImage from "../../assets/icon/Features2.png";
+import siteImage from "../../assets/icon/Features2.webp";
 import calIcon from "../../assets/icon/Cc.svg";
 import GenIcon from "../../assets/icon/Gg.svg";
 import TracIcon from "../../assets/icon/Tt.svg";
@@ -36,6 +36,9 @@ const Features = () => {
             <img
               src={siteImage}
               alt="Site Workers"
+              width={1050}
+              height={1103}
+              loading="lazy"
               className="w-full max-w-full h-full md:h-[500px] xl:h-[550px] object-contain"
             />
           </div>
@@ -45,7 +48,7 @@ const Features = () => {
             {/* ITEM 1 */}
             <div className="flex flex-col md:flex-row items-start gap-6">
               <div className="w-10 h-10 2xl:w-15 2xl:h-15 flex items-center justify-start shrink-0">
-                <img src={calIcon} alt="Calculator" />
+                <img src={calIcon} alt="Calculator" width={24} height={24} loading="lazy" />
               </div>
               <div className="border-b border-[#EFE9E7] pb-4 w-full">
                 <h3 className="text-base md:text-md xl:text-lg 2xl:text-xl font-semibold mb-1">
@@ -62,7 +65,7 @@ const Features = () => {
             {/* ITEM 2 */}
             <div className="flex flex-col md:flex-row items-start gap-6">
               <div className="w-10 h-10 2xl:w-15 2xl:h-15 flex items-center justify-start shrink-0">
-                <img src={GenIcon} alt="Document" />
+                <img src={GenIcon} alt="Document" width={24} height={24} loading="lazy" />
               </div>
               <div className="border-b border-[#EFE9E7] pb-4 w-full">
                 <h3 className="text-base md:text-md xl:text-lg 2xl:text-xl font-semibold mb-1">
@@ -79,7 +82,7 @@ const Features = () => {
             {/* ITEM 3 */}
             <div className="flex flex-col md:flex-row items-start gap-6">
               <div className="w-10 h-10 2xl:w-15 2xl:h-15 flex items-center justify-start shrink-0">
-                <img src={TracIcon} alt="Tracking" />
+                <img src={TracIcon} alt="Tracking" width={24} height={24} loading="lazy" />
               </div>
               <div className="border-b border-[#EFE9E7] pb-4 w-full">
                 <h3 className="text-base md:text-md xl:text-lg 2xl:text-xl font-semibold mb-1">
@@ -96,7 +99,7 @@ const Features = () => {
             {/* ITEM 4 */}
             <div className="flex flex-col md:flex-row items-start gap-6">
               <div className="w-10 h-10 2xl:w-15 2xl:h-15 flex items-center justify-start shrink-0">
-                <img src={DasIcon} alt="Dashboard" />
+                <img src={DasIcon} alt="Dashboard" width={24} height={24} loading="lazy" />
               </div>
               <div>
                 <h3 className="text-base md:text-md xl:text-lg 2xl:text-xl font-semibold mb-1">

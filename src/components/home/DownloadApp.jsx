@@ -1,8 +1,8 @@
 "use client";
 import React, { useRef, useEffect, useState } from "react";
-import downloadImg from "../../assets/icon/Download.png";
-import appleLogo from "../../assets/icon/Apple.png";
-import playStoreLogo from "../../assets/icon/Playstore.png";
+import downloadImg from "../../assets/icon/Download.webp";
+import appleLogo from "../../assets/icon/Apple.webp";
+import playStoreLogo from "../../assets/icon/Playstore.webp";
 import { trackEvent } from "../../utils/pixel";
 
 
@@ -43,6 +43,9 @@ const MockupImage = ({ src }) => {
       <img
         src={src}
         alt="ConstructionSaarthi Mobile App Interface"
+        width={900}
+        height={506}
+        loading="lazy"
         className="w-full h-auto"
       />
     </div>
@@ -77,7 +80,7 @@ const DownloadApp = () => {
             rel="noopener noreferrer"
             onClick={() => trackEvent("Lead")}
           >
-            <img src={appleLogo} alt="Apple" className="w-8 h-8 object-contain" />
+            <img src={appleLogo} alt="Apple" width={32} height={32} loading="lazy" className="w-8 h-8 object-contain" />
             <div className="flex flex-col items-start leading-[1.0]">
               <span className="text-[12px] font-normal opacity-60">Download on the</span>
               <span className="text-[20px] font-semibold ">App Store</span>
@@ -91,7 +94,7 @@ const DownloadApp = () => {
             rel="noopener noreferrer"
             onClick={() => trackEvent("Lead")}
           >
-            <img src={playStoreLogo} alt="Play Store" className="w-8 h-8 object-contain" />
+            <img src={playStoreLogo} alt="Play Store" width={32} height={32} loading="lazy" className="w-8 h-8 object-contain" />
             <div className="flex flex-col items-start leading-[1.0]">
               <span className="text-[12px] font-normal opacity-60 ">Download on the</span>
               <span className="text-[20px] font-semibold ">Play Store</span>

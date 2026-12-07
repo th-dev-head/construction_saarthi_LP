@@ -5,10 +5,10 @@ import tdIcon from "../../assets/icon/Td.svg";
 import mfIcon from "../../assets/icon/Mf.svg";
 import msIcon from "../../assets/icon/Ms.svg";
 
-import cpImg from "../../assets/icon/Create Your Project.png";
-import tdImg from "../../assets/icon/Track Daily Progress.png";
-import mfImg from "../../assets/icon/Manage Finance Effortlessly.png";
-import msImg from "../../assets/icon/Manage Inventory.png";
+import cpImg from "../../assets/icon/Create Your Project.webp";
+import tdImg from "../../assets/icon/Track Daily Progress.webp";
+import mfImg from "../../assets/icon/Manage Finance Effortlessly.webp";
+import msImg from "../../assets/icon/Manage Inventory.webp";
 
 const steps = [
   {
@@ -104,6 +104,9 @@ const HowItWorks = () => {
                 key={activeStep.id}
                 src={activeStep.image}
                 alt={activeStep.title}
+                width={900}
+                height={981}
+                loading="lazy"
                 className="w-full max-w-full h-full object-contain animate-fade-in border border-[#E9E2D8] rounded-[24px]"
               />
             </div>
