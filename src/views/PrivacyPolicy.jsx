@@ -542,10 +542,9 @@ const PrivacyPolicy = () => {
               </p>
               <p className="text-foreground mb-4">
                 We also integrate Google AdSense to serve advertisements on eligible public pages.
-                Third-party vendors, including Google, use cookies to serve ads based on a user's
-                prior visits to this website or other websites. Google's use of advertising cookies
-                enables it and its partners to serve ads based on your visit to our site and/or
-                other sites on the Internet.
+                Third-party vendors, including Google, use cookies (including the DoubleClick DART
+                cookie) to serve ads based on a user's prior visits to this website or other
+                websites on the Internet.
               </p>
               <p className="text-foreground mb-4">
                 You may opt out of personalized advertising by visiting{" "}
@@ -556,6 +555,15 @@ const PrivacyPolicy = () => {
                   className="text-primary hover:underline"
                 >
                   Google Ads Settings
+                </a>{" "}
+                or{" "}
+                <a
+                  href="https://www.aboutads.info/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline"
+                >
+                  www.aboutads.info
                 </a>
                 .
               </p>

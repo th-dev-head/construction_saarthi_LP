@@ -33,14 +33,37 @@ const TOOL_DOCS = {
       "Nominal mix ratios (M10–M25) are indicative only. Structural concrete for columns, heavy beams, or multi-storey RCC frames should follow an approved structural mix design.",
     guideSlug: "/resources/m20-concrete-mix-ratio-calculation-and-practical-example",
     guideTitle: "M20 Concrete Mix Ratio: Calculation and Practical Example",
+    howToSteps: [
+      "Select your Concrete Mix Grade (M10, M15, M20, or M25) based on structural requirements (M20 is standard for residential RCC slabs, beams, and footings under IS 456:2000).",
+      "Choose your preferred measurement unit (metres, feet, or millimetres) and enter the Length, Width, and Depth/Thickness of the pour.",
+      "Keep a 5% wastage allowance (or adjust for site handling) and click Calculate Estimate to view wet volume, dry volume, 50 kg cement bags, sand, and coarse aggregate.",
+    ],
+    referenceTable: {
+      title: "Concrete Mix Ratio Reference Table (IS 456 Context)",
+      headers: ["Grade", "Mix Ratio (C : S : A)", "Cement / m³ (50 kg bags)", "Common Site Application"],
+      rows: [
+        ["M10", "1 : 3 : 6", "~4.4 bags", "PCC levelling course, pathways"],
+        ["M15", "1 : 2 : 4", "~6.3 bags", "Flooring base, non-structural PCC"],
+        ["M20", "1 : 1.5 : 3", "~8.0 bags", "RCC slabs, beams, columns, footings"],
+        ["M25", "1 : 1 : 2", "~11.0 bags", "Heavy-load RCC columns, commercial slabs"],
+      ],
+    },
     faqs: [
       {
         q: "Why is wet volume multiplied by 1.54?",
         a: "Dry loose sand and coarse aggregate contain air voids. When mixed with water and cement paste, the volume compacts by roughly 35%, so ~1.54 m³ of dry loose materials is commonly assumed to produce 1 m³ of compacted wet concrete.",
       },
       {
-        q: "How many kg are in one cement bag?",
-        a: "Standard Indian cement bags weigh 50 kg per bag, with an assumed bulk density of 1,440 kg/m³.",
+        q: "Which grade is best for house slab casting in India?",
+        a: "As per IS 456:2000, M20 (1:1.5:3) is the minimum recommended grade for reinforced concrete (RCC) slabs and beams.",
+      },
+      {
+        q: "How many kg are in one cement bag, and how many cft in 1 brass?",
+        a: "Standard Indian cement bags weigh 50 kg per bag (bulk density 1,440 kg/m³). One brass of sand or aggregate equals 100 cubic feet (cft).",
+      },
+      {
+        q: "Should I add extra wastage?",
+        a: "Yes, adding 5% wastage helps cover spillage, mortar sticking to mixer drums, and minor formwork leakage.",
       },
     ],
   },
@@ -58,14 +81,35 @@ const TOOL_DOCS = {
       "Outputs represent approximate theoretical weight. Actual supplied weight on weighbridges can vary within IS 1786 rolling tolerances and manufacturer specifications.",
     guideSlug: "/resources/how-to-calculate-steel-weight-using-bar-diameter",
     guideTitle: "How to Calculate Steel Weight Using Bar Diameter",
+    howToSteps: [
+      "Select the nominal TMT bar diameter (6 mm to 32 mm) from your structural drawing or Bar Bending Schedule (BBS).",
+      "Choose length in metres or feet and enter the cutting length per bar.",
+      "Enter the total quantity of bars and click Calculate Estimate to get unit weight (kg/m), total kg, and metric tonnes.",
+    ],
+    referenceTable: {
+      title: "Standard TMT Bar Unit Weight Chart (IS 1786)",
+      headers: ["Diameter (mm)", "Weight / Metre (kg/m)", "12 m Standard Bar (kg)", "Typical Structural Use"],
+      rows: [
+        ["8 mm", "0.395 kg/m", "4.74 kg", "Stirrups, slab distribution bars"],
+        ["10 mm", "0.617 kg/m", "7.41 kg", "Main slab bars, lintels"],
+        ["12 mm", "0.889 kg/m", "10.67 kg", "Beams, small columns, heavy slabs"],
+        ["16 mm", "1.580 kg/m", "18.96 kg", "Main column & beam longitudinal bars"],
+        ["20 mm", "2.469 kg/m", "29.63 kg", "Heavy columns, multi-storey beams"],
+        ["25 mm", "3.858 kg/m", "46.30 kg", "Foundations, high-load columns"],
+      ],
+    },
     faqs: [
       {
         q: "Where does 162 come from in D² / 162?",
         a: "It comes from (π / 4) × D² × 1 m × 7,850 kg/m³ converted from mm² to m²: (3.14159 / 4) × 7850 / 1,000,000 ≈ 1 / 162.28.",
       },
       {
-        q: "Does this include lap length or wastage?",
-        a: "No. Add appropriate lap lengths, hook allowances, and cutting wastage separately based on your bar bending schedule.",
+        q: "What is the standard length of a TMT bar in India?",
+        a: "Standard factory-supplied TMT bars are 12 metres (approx. 39.37 feet) long.",
+      },
+      {
+        q: "Does this include lap length or cutting wastage?",
+        a: "No. Add appropriate lap lengths, hook allowances, and 3%–5% cutting wastage separately based on your bar bending schedule.",
       },
     ],
   },
@@ -83,14 +127,31 @@ const TOOL_DOCS = {
       "Assumes uniform coursing and standard bond. Actual brick counts vary with non-standard brick dimensions, frog size, half-brick vs full-brick bonds, and site breakage.",
     guideSlug: "/resources/brickwork-estimation-for-a-100-sq-ft-wall",
     guideTitle: "Brickwork Estimation for a 100 Sq. Ft. Wall",
+    howToSteps: [
+      "Select metres or feet and enter the gross Wall Length and Wall Height.",
+      "Choose wall thickness: 115 mm (4.5-inch half-brick partition) or 230 mm (9-inch full-brick external wall).",
+      "Enter total door/window opening area to deduct and keep 5% wastage to get net wall volume and brick count.",
+    ],
+    referenceTable: {
+      title: "Quick Reference: Bricks per 100 Sq. Ft. Wall (Indicative)",
+      headers: ["Wall Type", "Thickness", "Modular Bricks (190×90×90 mm)", "Typical Mortar Ratio"],
+      rows: [
+        ["Half-Brick Partition Wall", "115 mm (4.5 in)", "~535 – 560 bricks", "1 : 4 (richer mix)"],
+        ["Full-Brick External Wall", "230 mm (9 in)", "~1,070 – 1,125 bricks", "1 : 6 cement-sand"],
+      ],
+    },
     faqs: [
       {
         q: "What is the standard modular brick size in India?",
-        a: "Standard modular brick size is 190 mm × 90 mm × 90 mm (200 × 100 × 100 mm with 10 mm mortar). Conventional regional bricks are often ~230 × 110 × 70 mm.",
+        a: "Standard modular brick size (IS 1077) is 190 mm × 90 mm × 90 mm (200 × 100 × 100 mm with 10 mm mortar). Conventional regional clay bricks vary (~230 × 110 × 70 mm).",
       },
       {
         q: "Why should door and window openings be deducted?",
         a: "Deducting openings prevents over-ordering bricks for wall sections occupied by frames and glazing.",
+      },
+      {
+        q: "Which mortar ratio is used for 4.5-inch vs 9-inch walls?",
+        a: "1:4 cement-sand mortar is commonly used for 4.5-inch partition walls for added stiffness, while 1:6 is standard for 9-inch walls.",
       },
     ],
   },
@@ -108,6 +169,21 @@ const TOOL_DOCS = {
       "Reference tier rates are illustrative regional benchmarks (Gujarat/India residential context, 2026) and NOT live market quotes. Land cost, municipal approvals, compound walls, deep foundations, solar, modular interiors, and GST are excluded unless factored into your rate.",
     guideSlug: "/resources/construction-cost-per-sq-ft-in-gujarat-factors-to-consider",
     guideTitle: "Construction Cost Per Sq. Ft. in Gujarat: Factors to Consider",
+    howToSteps: [
+      "Enter your total proposed Built-up Area in sq. ft. or sq. m.",
+      "Choose a Specification Tier (Basic, Standard, or Premium) or enter your local contractor's quoted rate per sq. ft.",
+      "Set a contingency allowance (typically 5%–10%) to view an itemised structural, finishing, and MEP budget breakdown.",
+    ],
+    referenceTable: {
+      title: "Indicative Residential Cost Breakdown Share",
+      headers: ["Cost Component", "Typical Share", "Key Cost Drivers"],
+      rows: [
+        ["Substructure & Superstructure (RCC, Masonry)", "~42%", "Soil depth, floor count, steel & cement rates"],
+        ["Finishing (Plaster, Tiles, Paint, Doors/Windows)", "~34%", "Flooring brand, window frames, elevation work"],
+        ["MEP Services (Plumbing, Electrical, Sanitary)", "~16%", "Concealed wiring, sanitaryware, CPVC/UPVC specs"],
+        ["Site Overheads & Supervision", "~8%", "Site labour welfare, curing, supervision"],
+      ],
+    },
     faqs: [
       {
         q: "Is the default tier rate a guaranteed contractor quote?",
@@ -115,7 +191,11 @@ const TOOL_DOCS = {
       },
       {
         q: "What is typically excluded from basic per sq. ft. rates?",
-        a: "Land purchase, government/RERA approvals, borewell, lift, modular kitchen/wardrobes, and external landscaping are usually quoted separately.",
+        a: "Land purchase, government/RERA approvals, borewell, lift, modular kitchen/wardrobes, compound walls, and GST are usually quoted separately.",
+      },
+      {
+        q: "Why should I include a 5%–10% contingency?",
+        a: "Material price fluctuations, foundation depth adjustments after excavation, and mid-project specification upgrades are common on residential builds.",
       },
     ],
   },
@@ -133,6 +213,20 @@ const TOOL_DOCS = {
       "Uneven brickwork, plumb corrections, and excessive rebound during application can increase actual mortar consumption beyond theoretical thickness.",
     guideSlug: "/resources/how-to-calculate-wall-plaster-material",
     guideTitle: "How to Calculate Wall Plaster Material",
+    howToSteps: [
+      "Select sq. m. or sq. ft. and enter the net plasterable wall or ceiling surface area (after deducting large openings).",
+      "Choose plaster thickness (12 mm internal, 15 mm rough/external, or 20 mm double-coat external) and mortar ratio (1:3 to 1:6).",
+      "Click Calculate Estimate to get dry mortar volume, 50 kg cement bags, and fine sand quantity.",
+    ],
+    referenceTable: {
+      title: "Standard Plaster Thickness & Mortar Ratio Guide",
+      headers: ["Application", "Thickness", "Common Mortar Ratio", "Notes"],
+      rows: [
+        ["RCC Ceiling Plaster", "6 – 10 mm", "1 : 3 or 1 : 4", "Thin coat on smooth shuttered soffit"],
+        ["Internal Smooth Wall", "12 mm", "1 : 4 or 1 : 5", "Standard internal masonry face"],
+        ["Rough / External Wall", "15 – 20 mm", "1 : 4", "Weather-exposed or uneven brick faces"],
+      ],
+    },
     faqs: [
       {
         q: "Which mortar ratio is used for internal vs external plaster?",
@@ -141,6 +235,10 @@ const TOOL_DOCS = {
       {
         q: "Why is a 1.33 factor used for plaster instead of 1.54?",
         a: "Plaster mortar uses only cement and fine sand (no coarse aggregate), so the void adjustment factor is lower (typically ~1.30–1.35) than concrete.",
+      },
+      {
+        q: "How long should plaster be cured?",
+        a: "Water curing for at least 7 days after plastering prevents shrinkage cracks and helps the mortar achieve proper surface hardness.",
       },
     ],
   },
@@ -922,6 +1020,52 @@ const CalculatorPage = ({ slug }) => {
               )}
             </div>
           </div>
+
+          {/* How to Use & Reference Table */}
+          {doc.howToSteps && (
+            <div className="bg-white rounded-2xl border border-[#E9E2D8] p-6 space-y-3">
+              <h2 className="text-xl font-bold text-[#060C12]">
+                How to Use This {doc.title}
+              </h2>
+              <ol className="list-decimal pl-5 space-y-2 text-sm text-[#5F5F5F] leading-relaxed">
+                {doc.howToSteps.map((step, i) => (
+                  <li key={i}>{step}</li>
+                ))}
+              </ol>
+            </div>
+          )}
+
+          {doc.referenceTable && (
+            <div className="bg-white rounded-2xl border border-[#E9E2D8] p-6 space-y-3">
+              <h2 className="text-xl font-bold text-[#060C12]">
+                {doc.referenceTable.title}
+              </h2>
+              <div className="overflow-x-auto rounded-xl border border-[#E9E2D8]">
+                <table className="w-full text-left text-xs sm:text-sm">
+                  <thead className="bg-[#F9F6F3] text-[#060C12] font-semibold">
+                    <tr>
+                      {doc.referenceTable.headers.map((h) => (
+                        <th key={h} className="px-4 py-3 border-b border-[#E9E2D8]">
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#E9E2D8]">
+                    {doc.referenceTable.rows.map((row, rIdx) => (
+                      <tr key={rIdx} className="bg-white">
+                        {row.map((cell, cIdx) => (
+                          <td key={cIdx} className="px-4 py-3 text-[#2D2D2D]">
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
 
           {/* Methodology, Worked Example & Limitations */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

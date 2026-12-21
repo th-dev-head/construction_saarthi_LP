@@ -9,7 +9,7 @@ import { TOOLS_CATALOG } from "../../utils/calculators";
  * while keeping the exact warm ConstructionSaarthi theme.
  */
 const HomeResourcesTools = () => {
-  const featuredArticles = ARTICLES.slice(0, 4);
+  const featuredArticles = [...ARTICLES].reverse().slice(0, 6);
 
   return (
     <>
@@ -87,7 +87,7 @@ const HomeResourcesTools = () => {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {featuredArticles.map((article) => (
               <Link
                 key={article.slug}
@@ -95,9 +95,12 @@ const HomeResourcesTools = () => {
                 className="bg-white rounded-2xl border border-[#E9E2D8] p-5 flex flex-col justify-between hover:border-[#B02E0C] transition-colors"
               >
                 <div className="space-y-2">
-                  <span className="text-[11px] font-semibold text-[#B02E0C]">
-                    {article.categoryName}
-                  </span>
+                  <div className="flex items-center justify-between gap-2 text-[11px]">
+                    <span className="font-semibold text-[#B02E0C]">
+                      {article.categoryName}
+                    </span>
+                    <span className="text-[#5F5F5F]">{article.readTime}</span>
+                  </div>
                   <h3 className="font-bold text-base text-[#060C12] leading-snug">
                     {article.title}
                   </h3>
@@ -105,9 +108,12 @@ const HomeResourcesTools = () => {
                     {article.excerpt}
                   </p>
                 </div>
-                <span className="text-xs font-semibold text-[#2D2D2D] mt-4 inline-block">
-                  Read guide →
-                </span>
+                <div className="flex items-center justify-between text-xs mt-4 pt-3 border-t border-[#E9E2D8]/70">
+                  <span className="text-[#5F5F5F] truncate">{article.author}</span>
+                  <span className="font-semibold text-[#2D2D2D] shrink-0">
+                    Read guide →
+                  </span>
+                </div>
               </Link>
             ))}
           </div>
