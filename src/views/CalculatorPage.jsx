@@ -1123,6 +1123,84 @@ const CalculatorPage = ({ slug }) => {
             </div>
           </div>
 
+          {/* Indicative Market Rates & Wastage Allowances */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div className="bg-white rounded-2xl border border-[#E9E2D8] p-6 space-y-3">
+              <h2 className="text-lg font-bold text-[#060C12]">
+                Indicative Indian Material Rates (2026 Reference)
+              </h2>
+              <div className="overflow-x-auto rounded-xl border border-[#E9E2D8]">
+                <table className="w-full text-left text-xs">
+                  <thead className="bg-[#F9F6F3] text-[#060C12] font-semibold">
+                    <tr>
+                      <th className="px-3 py-2.5 border-b border-[#E9E2D8]">Material</th>
+                      <th className="px-3 py-2.5 border-b border-[#E9E2D8]">Unit</th>
+                      <th className="px-3 py-2.5 border-b border-[#E9E2D8]">Indicative Rate</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#E9E2D8]">
+                    <tr>
+                      <td className="px-3 py-2 text-[#2D2D2D]">Cement (OPC 53 / PPC)</td>
+                      <td className="px-3 py-2 text-[#5F5F5F]">50 kg Bag</td>
+                      <td className="px-3 py-2 text-[#2D2D2D]">₹360 – ₹430</td>
+                    </tr>
+                    <tr>
+                      <td className="px-3 py-2 text-[#2D2D2D]">TMT Steel (Fe 500D / 550D)</td>
+                      <td className="px-3 py-2 text-[#5F5F5F]">Per Kg</td>
+                      <td className="px-3 py-2 text-[#2D2D2D]">₹62 – ₹74 / kg</td>
+                    </tr>
+                    <tr>
+                      <td className="px-3 py-2 text-[#2D2D2D]">River Sand / M-Sand</td>
+                      <td className="px-3 py-2 text-[#5F5F5F]">Per cu. ft.</td>
+                      <td className="px-3 py-2 text-[#2D2D2D]">₹45 – ₹75 / cft</td>
+                    </tr>
+                    <tr>
+                      <td className="px-3 py-2 text-[#2D2D2D]">20 mm Coarse Aggregate</td>
+                      <td className="px-3 py-2 text-[#5F5F5F]">Per cu. ft.</td>
+                      <td className="px-3 py-2 text-[#2D2D2D]">₹35 – ₹50 / cft</td>
+                    </tr>
+                    <tr>
+                      <td className="px-3 py-2 text-[#2D2D2D]">Red Clay Bricks</td>
+                      <td className="px-3 py-2 text-[#5F5F5F]">Per 1,000 Nos</td>
+                      <td className="px-3 py-2 text-[#2D2D2D]">₹6,500 – ₹9,500</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-[11px] text-[#5F5F5F]">
+                Rates vary by city, brand, and transport distance. Always verify with local suppliers before procurement.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-2xl border border-[#E9E2D8] p-6 space-y-3">
+              <h2 className="text-lg font-bold text-[#060C12]">
+                Standard Site Wastage Allowances (IS 1200 & Field Practice)
+              </h2>
+              <ul className="space-y-2.5 text-xs sm:text-sm text-[#5F5F5F] leading-relaxed">
+                <li>
+                  <strong className="text-[#2D2D2D]">Concrete (RMC / Site Mix):</strong>{" "}
+                  Add <strong>3% – 5%</strong> for spillage, mixer residue, and minor formwork bulging.
+                </li>
+                <li>
+                  <strong className="text-[#2D2D2D]">TMT Steel Bars:</strong>{" "}
+                  Add <strong>3% – 5%</strong> for cutting off-cuts, spacer chairs, and lap lengths.
+                </li>
+                <li>
+                  <strong className="text-[#2D2D2D]">Bricks & Blocks:</strong>{" "}
+                  Add <strong>5% – 8%</strong> for transit breakage and half-brick cutting at corners.
+                </li>
+                <li>
+                  <strong className="text-[#2D2D2D]">Wall & Ceiling Plaster:</strong>{" "}
+                  Add <strong>5% – 10%</strong> for rebound loss and uneven masonry plumb variations.
+                </li>
+                <li>
+                  <strong className="text-[#2D2D2D]">Tiles & Flooring:</strong>{" "}
+                  Add <strong>7% – 10%</strong> (12%–15% for diagonal laying patterns) plus skirting spares.
+                </li>
+              </ul>
+            </div>
+          </div>
+
           {/* Other Calculators */}
           <div className="space-y-3">
             <h2 className="text-xl font-bold text-[#060C12]">
