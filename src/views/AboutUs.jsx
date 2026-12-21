@@ -84,7 +84,7 @@ const AboutUs = () => {
 
             <section className="space-y-3">
               <h2 className="text-2xl font-bold text-[#060C12]">
-                How Our Educational Content Is Prepared
+                Our Editorial & Calculation Standards
               </h2>
               <p className="text-[#5F5F5F] leading-relaxed">
                 Every guide and calculator methodology published in our{" "}
@@ -95,10 +95,11 @@ const AboutUs = () => {
                   Construction Resources
                 </Link>{" "}
                 section explains its exact formulas, unit conversions, and
-                standard engineering assumptions. All calculations are intended
-                for planning and indicative estimation purposes and should be
-                verified against approved structural drawings and local site
-                conditions.
+                standard Indian civil engineering assumptions (aligned with IS
+                456:2000, IS 1200, and IS 1786 practices). All calculations are
+                intended for planning and indicative estimation purposes and
+                should be verified against approved structural drawings and local
+                site conditions.
               </p>
             </section>
 

@@ -624,4 +624,551 @@ export const ARTICLES = [
       },
     ],
   },
+  {
+    slug: "types-of-cement-in-india-opc-43-opc-53-vs-ppc",
+    title: "Types of Cement in India: OPC 43, OPC 53 vs PPC – Complete Site Guide",
+    excerpt:
+      "Compare OPC 43, OPC 53, and PPC cement grades by IS code, setting time, heat of hydration, and ideal site applications for slabs, plaster, and foundations.",
+    categorySlug: "construction-basics",
+    categoryName: "Construction Basics",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-21",
+    readTime: "6 min read",
+    relatedToolSlug: "/tools/concrete-calculator",
+    relatedToolTitle: "Concrete Calculator",
+    sections: [
+      {
+        heading: "1. What 43 and 53 Mean in OPC Cement",
+        paragraphs: [
+          "Selecting the right grade of cement is one of the most important decisions on a residential or commercial site. OPC stands for Ordinary Portland Cement, and the number (43 or 53) represents the minimum compressive strength in MPa (Megapascals) after 28 days of curing under Bureau of Indian Standards (BIS) testing.",
+          "OPC 43 Grade (IS 269) reaches a minimum 43 MPa at 28 days, whereas OPC 53 Grade (IS 269) reaches 53 MPa and gains early strength faster, making it common for structural RCC pours where faster formwork stripping is planned.",
+        ],
+      },
+      {
+        heading: "2. What Is PPC Cement (IS 1489)?",
+        paragraphs: [
+          "PPC (Portland Pozzolana Cement) is produced by blending OPC clinker with 15%–35% pozzolanic material such as fly ash. Although its 3-day and 7-day early strength is slightly slower than OPC 53, its long-term strength, lower heat of hydration, and resistance to hairline cracking and sulphate attack are superior.",
+        ],
+        table: {
+          headers: ["Feature", "OPC 43", "OPC 53", "PPC"],
+          rows: [
+            ["IS Standard", "IS 269:2015", "IS 269:2015", "IS 1489 (Part 1)"],
+            ["Initial Setting Time", "30 minutes (min)", "30 minutes (min)", "30 minutes (min)"],
+            ["Early Strength (7 Days)", "Medium", "High", "Moderate"],
+            ["Heat of Hydration", "Moderate", "High (higher shrinkage risk)", "Low (fewer thermal cracks)"],
+            ["Best Used For", "Brickwork, plaster, flooring", "RCC slabs, beams, columns", "Plaster, brickwork, foundations, slabs"],
+          ],
+        },
+      },
+      {
+        heading: "3. Practical Site Recommendations & Freshness Checks",
+        paragraphs: [
+          "Use OPC 53 for structural RCC elements when early deshuttering (7–14 days) is required, or PPC when 14-day curing is assured. For plastering and masonry, always prefer PPC or OPC 43—avoid OPC 53 in plaster because its higher heat of hydration increases shrinkage cracks.",
+          "Before using any batch on site, check the W/M/Y (Week/Month/Year) print on the bag. Avoid using cement older than 90 days without lab re-testing, and run simple lump and float checks on stored bags.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can PPC cement be used for RCC roof slabs?",
+        a: "Yes. PPC is widely used for residential RCC slabs provided proper water curing is maintained for at least 14 days.",
+      },
+      {
+        q: "Why should OPC 53 be avoided for wall plaster?",
+        a: "OPC 53 generates higher heat of hydration during setting, which can cause hairline shrinkage cracks in thin plaster layers.",
+      },
+    ],
+  },
+  {
+    slug: "understanding-construction-drawings-plan-section-elevation",
+    title: "Understanding Construction Drawings: Plan, Section & Elevation for Site Teams",
+    excerpt:
+      "How site supervisors and contractors read architectural floor plans, structural column layouts, sections, and elevations without costly misinterpretations.",
+    categorySlug: "construction-basics",
+    categoryName: "Construction Basics",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-21",
+    readTime: "6 min read",
+    relatedToolSlug: "/tools/brick-calculator",
+    relatedToolTitle: "Brick Calculator",
+    sections: [
+      {
+        heading: "1. Floor Plan vs Structural Framing Plan",
+        paragraphs: [
+          "An architectural floor plan is a horizontal cut taken roughly 1.2 m (4 ft) above floor level, showing room sizes, door/window swings, wall thicknesses, and staircase direction. However, masonry layout must always be cross-checked against the structural column centre-line drawing.",
+          "Never scale dimensions directly off a printed sheet with a ruler; always read written dimension callouts and check the revision number and date in the title block.",
+        ],
+      },
+      {
+        heading: "2. Reading Sections and Elevations",
+        paragraphs: [
+          "A Section drawing cuts vertically through the building to expose floor-to-floor heights, beam depths, slab thicknesses, sill/lintel levels, and staircase headroom. Elevations show external facade finishes, window heights, and parapet levels.",
+        ],
+        table: {
+          headers: ["Drawing Type", "What It Shows", "Who Uses It Most"],
+          rows: [
+            ["Centre-Line & Footing Plan", "Gridlines, column positions, footing sizes", "Surveyor, excavation & RCC team"],
+            ["Architectural Floor Plan", "Room sizes, walls, door/window schedules", "Masons, site supervisor, MEP"],
+            ["Beam & Slab Reinforcement", "Bar diameters, spacing, crank & lap zones", "Bar benders, site engineer"],
+            ["Cross Section", "Vertical heights, plinth, lintel & slab levels", "Formwork & finishing teams"],
+          ],
+        },
+      },
+      {
+        heading: "3. Avoiding Common Drawing Errors on Site",
+        paragraphs: [
+          "Keep a single marked 'Good for Construction (GFC)' drawing set on site and archive superseded prints immediately so masons or bar benders do not execute outdated revisions.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does GFC mean on a construction drawing?",
+        a: "GFC stands for 'Good for Construction', meaning the drawing is finalized and approved by the architect/structural engineer for site execution.",
+      },
+    ],
+  },
+  {
+    slug: "water-cement-ratio-explained-why-extra-water-weakens-concrete",
+    title: "Water-Cement Ratio Explained: Why Extra Water Weakens Concrete",
+    excerpt:
+      "Understand how water-cement (w/c) ratio controls concrete strength, workability, and durability, and why adding extra water on site ruins RCC quality.",
+    categorySlug: "construction-basics",
+    categoryName: "Construction Basics",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-21",
+    readTime: "5 min read",
+    relatedToolSlug: "/tools/concrete-calculator",
+    relatedToolTitle: "Concrete Calculator",
+    sections: [
+      {
+        heading: "1. What Is the Water-Cement Ratio?",
+        paragraphs: [
+          "The water-cement (w/c) ratio is the ratio of the weight of water to the weight of cement used in a concrete mix. Chemically, cement requires roughly 0.23 to 0.25 parts water by weight for complete hydration, plus extra water for workability—typically bringing practical w/c ratios to 0.45–0.55.",
+        ],
+      },
+      {
+        heading: "2. Why Adding Extra Water at the Mixer Is Harmful",
+        paragraphs: [
+          "Site crews often ask for extra water to make concrete flow faster around congested steel. Excess water that is not consumed by hydration eventually evaporates, leaving behind microscopic capillary pores.",
+          "These pores sharply reduce 28-day compressive strength, increase surface dusting and honeycombing, and allow moisture and chlorides to reach reinforcement steel.",
+        ],
+        table: {
+          headers: ["Typical W/C Ratio", "Effect on Concrete", "Recommended Practice"],
+          rows: [
+            ["0.40 – 0.45", "High strength, low permeability", "Use approved superplasticizer if higher flow is needed"],
+            ["0.45 – 0.50", "Balanced strength & workability for M20–M25", "Standard residential RCC with vibrator compaction"],
+            ["Above 0.60", "Segregation, bleeding, weak porous concrete", "Avoid on structural RCC pours"],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: "How many litres of water are used per 50 kg cement bag?",
+        a: "At a 0.45–0.50 w/c ratio, roughly 22.5 to 25 litres of water are needed per 50 kg bag, adjusted for sand moisture content.",
+      },
+    ],
+  },
+  {
+    slug: "curing-schedule-for-concrete-brickwork-and-plaster",
+    title: "Curing Schedule for Concrete, Brickwork & Plaster (IS Code Guide)",
+    excerpt:
+      "Minimum curing durations, ponding vs wet hessian methods, and temperature precautions for RCC slabs, columns, brickwork, and plaster.",
+    categorySlug: "construction-basics",
+    categoryName: "Construction Basics",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-11",
+    updatedAt: "2026-12-21",
+    readTime: "5 min read",
+    relatedToolSlug: "/tools/plaster-calculator",
+    relatedToolTitle: "Plaster Calculator",
+    sections: [
+      {
+        heading: "1. Why Curing Determines Final Strength",
+        paragraphs: [
+          "Concrete and cement mortar do not gain strength by drying out—they gain strength through hydration, a chemical reaction between cement and water. If surface moisture evaporates too quickly in hot or windy weather, hydration stops and shrinkage cracks appear.",
+        ],
+      },
+      {
+        heading: "2. Recommended Curing Duration & Methods",
+        paragraphs: [
+          "As per IS 456:2000, exposed concrete surfaces must be kept continuously damp for at least 7 days with OPC and at least 10 days with blended cements (PPC/PSC), extending to 14 days in hot dry climates.",
+        ],
+        table: {
+          headers: ["Work Element", "Minimum Curing Days", "Best Site Method"],
+          rows: [
+            ["RCC Roof Slab", "10 – 14 days", "Water ponding with mortar bunds (25–50 mm deep)"],
+            ["RCC Columns & Beams", "10 – 14 days", "Wrapped wet gunny/hessian cloth kept damp"],
+            ["Brickwork Masonry", "7 days", "Sprinkling water 2–3 times daily"],
+            ["Wall & Ceiling Plaster", "7 days", "Light water spray starting 24 hours after finish"],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: "When should slab ponding start after casting?",
+        a: "Start light misting once the concrete has set (roughly 6–10 hours) and build ponding bunds after 24 hours.",
+      },
+    ],
+  },
+  {
+    slug: "aac-blocks-vs-red-clay-bricks-cost-weight-mortar-comparison",
+    title: "AAC Blocks vs Red Clay Bricks: Cost, Weight & Mortar Comparison",
+    excerpt:
+      "Compare Autoclaved Aerated Concrete (AAC) blocks and traditional red clay bricks across dead load, mortar consumption, thermal insulation, and labour speed.",
+    categorySlug: "material-estimation",
+    categoryName: "Material Estimation",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-12",
+    updatedAt: "2026-12-21",
+    readTime: "6 min read",
+    relatedToolSlug: "/tools/brick-calculator",
+    relatedToolTitle: "Brick Calculator",
+    sections: [
+      {
+        heading: "1. Size and Dead Weight Differences",
+        paragraphs: [
+          "AAC blocks are lightweight precast masonry units (typically 600 × 200 × 100/150/200 mm) with a dry density of 550–650 kg/m³, roughly one-third the weight of conventional red clay bricks (1,800–1,950 kg/m³). Lower wall dead load can help reduce structural steel and foundation requirements in multi-storey RCC frames.",
+        ],
+        table: {
+          headers: ["Parameter", "Red Clay Bricks", "AAC Blocks"],
+          rows: [
+            ["Typical Unit Size", "190×90×90 mm or 230×110×70 mm", "600×200×100–200 mm"],
+            ["Dry Density", "~1,850 kg/m³", "~600 kg/m³"],
+            ["Jointing Material", "10–12 mm cement-sand mortar", "3–4 mm polymer block adhesive"],
+            ["Thermal Insulation", "Moderate", "High (cellular air pores)"],
+          ],
+        },
+      },
+      {
+        heading: "2. Mortar & Plaster Considerations",
+        paragraphs: [
+          "Because AAC blocks have uniform factory dimensions and use thin 3 mm block-joining adhesive, wet mortar usage drops sharply and walls require thinner plaster. However, AAC walls need proper chicken-mesh / fibre-mesh strips at RCC-masonry junctions and chemical anchors for heavy wall fixtures.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many AAC blocks (600×200×200 mm) equal 1 cubic metre?",
+        a: "Approximately 41.6 blocks (order ~43–44 blocks per m³ including cutting wastage).",
+      },
+    ],
+  },
+  {
+    slug: "labour-rate-vs-material-contract-in-india",
+    title: "Labour Rate vs Material Contract in India: Which Saves More Money?",
+    excerpt:
+      "Compare labour-only contracting and turnkey material+labour contracts in India so homeowners and builders pick the right model for their project.",
+    categorySlug: "construction-cost",
+    categoryName: "Construction Cost",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-21",
+    readTime: "6 min read",
+    relatedToolSlug: "/tools/construction-cost-calculator",
+    relatedToolTitle: "Construction Cost Calculator",
+    sections: [
+      {
+        heading: "1. How Labour-Only Contracts Work",
+        paragraphs: [
+          "In a labour-rate contract, the owner purchases all cement, steel, sand, bricks, and finishing items directly while paying the contractor a fixed rate per sq. ft. for shuttering, bar bending, concreting, masonry, and plastering.",
+          "This offers full control over material brands and can save 8%–12% on contractor markups—provided the owner or site engineer can dedicate daily time to procurement and material reconciliation.",
+        ],
+      },
+      {
+        heading: "2. How Turnkey (With-Material) Contracts Work",
+        paragraphs: [
+          "In a turnkey contract, the contractor supplies both labour and materials at an agreed per-sq.-ft. rate. This is convenient for busy owners, but requires a crystal-clear written specification sheet listing exact cement, steel, tile, pipe, and wire brands to prevent quality compromises.",
+        ],
+        table: {
+          headers: ["Factor", "Labour-Only Contract", "With-Material (Turnkey)"],
+          rows: [
+            ["Material Brand Control", "100% owner-controlled", "Depends on written spec annexure"],
+            ["Owner Time Required", "High (daily orders & checks)", "Low to moderate (stage inspections)"],
+            ["Risk of Price Spike", "Borne by owner", "Usually fixed unless escalation clause exists"],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: "What should be written in a turnkey construction agreement?",
+        a: "Include built-up area measurement rules, exact material brands/grades, stage-wise payment milestones, exclusions, and defect liability period.",
+      },
+    ],
+  },
+  {
+    slug: "hidden-costs-in-home-construction-homeowners-miss",
+    title: "Hidden Costs in Home Construction Most Homeowners Miss",
+    excerpt:
+      "Plan beyond the contractor's per-square-foot quote by budgeting for municipal approvals, soil depth variations, borewell, compound walls, and utility connections.",
+    categorySlug: "construction-cost",
+    categoryName: "Construction Cost",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-21",
+    readTime: "5 min read",
+    relatedToolSlug: "/tools/construction-cost-calculator",
+    relatedToolTitle: "Construction Cost Calculator",
+    sections: [
+      {
+        heading: "1. Pre-Construction & Statutory Costs",
+        paragraphs: [
+          "Architect/structural engineering fees, soil investigation, municipal building plan scrutiny fees, and temporary water/electricity connections are rarely part of a builder's per-sq.-ft. civil quote.",
+        ],
+      },
+      {
+        heading: "2. External & Finishing Exclusions",
+        paragraphs: [
+          "Compound walls, main MS gate, underground sump/overhead tanks, rainwater harvesting pits, anti-termite treatment, modular kitchen/wardrobes, and GST can add 15%–25% on top of the base structure+finishing estimate.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much buffer should I keep above the base construction quote?",
+        a: "Keep at least a 10%–15% contingency buffer for external site works, approvals, and specification upgrades.",
+      },
+    ],
+  },
+  {
+    slug: "1000-sq-ft-house-construction-cost-breakdown",
+    title: "1,000 Sq. Ft. House Construction Cost Breakdown (Stage-Wise Budget)",
+    excerpt:
+      "Understand how a 1,000 sq. ft. residential construction budget splits across excavation, RCC structure, brickwork, plaster, flooring, MEP, and painting.",
+    categorySlug: "construction-cost",
+    categoryName: "Construction Cost",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-21",
+    readTime: "6 min read",
+    relatedToolSlug: "/tools/construction-cost-calculator",
+    relatedToolTitle: "Construction Cost Calculator",
+    sections: [
+      {
+        heading: "1. Stage-Wise Percentage Allocation",
+        paragraphs: [
+          "Regardless of your city's exact rate per sq. ft., residential RCC construction budgets follow fairly consistent stage-wise proportions. Knowing these percentages helps you plan cash flow before each milestone.",
+        ],
+        table: {
+          headers: ["Construction Stage", "Indicative Budget Share", "Key Items Included"],
+          rows: [
+            ["Substructure (Foundation & Plinth)", "12% – 15%", "Excavation, PCC, footings, plinth beam, backfilling"],
+            ["Superstructure (Columns, Beams, Slab, Walls)", "28% – 32%", "RCC frame, shuttering, brickwork/AAC masonry"],
+            ["Plastering & Waterproofing", "8% – 10%", "Internal/external plaster, bathroom & terrace waterproofing"],
+            ["Flooring, Doors & Windows", "18% – 22%", "Tiles/granite, main door, flush doors, UPVC/aluminium windows"],
+            ["MEP (Plumbing, Electrical, Sanitary)", "14% – 16%", "Concealed conduits, wiring, switches, CPVC/SWR pipes, fittings"],
+            ["Painting & Misc. Overheads", "8% – 10%", "Putty, primer, interior/exterior emulsion, site cleaning"],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: "Does this breakdown include land or modular furniture?",
+        a: "No. Stage-wise percentages apply strictly to civil structure, MEP, and standard building finishes.",
+      },
+    ],
+  },
+  {
+    slug: "clear-cover-in-rcc-is-456-guide",
+    title: "Clear Cover in RCC: Minimum Cover for Slab, Beam, Column & Footing (IS 456:2000)",
+    excerpt:
+      "Learn minimum nominal concrete cover values under IS 456:2000 for slabs, beams, columns, and footings, and why proper cover blocks prevent steel corrosion.",
+    categorySlug: "civil-engineering",
+    categoryName: "Civil Engineering",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-21",
+    readTime: "5 min read",
+    relatedToolSlug: "/tools/concrete-calculator",
+    relatedToolTitle: "Concrete Calculator",
+    sections: [
+      {
+        heading: "1. What Is Clear Cover in RCC?",
+        paragraphs: [
+          "Clear cover (nominal cover) is the distance between the outer face of the concrete and the nearest surface of the steel reinforcement bar—including stirrups and links. Adequate cover protects TMT bars from moisture, oxygen, rusting, and fire.",
+        ],
+        table: {
+          headers: ["Structural Member", "Mild Exposure (Internal)", "Moderate Exposure (External/Coastal)", "Typical Cover Block"],
+          rows: [
+            ["RCC Slab", "20 mm", "30 mm", "20 mm"],
+            ["RCC Beam", "25 mm", "30 mm", "25 mm"],
+            ["RCC Column", "40 mm", "40 mm", "40 mm"],
+            ["Footing / Foundation", "50 mm", "50 mm (75 mm on soil)", "50 mm"],
+            ["Staircase", "15–20 mm", "30 mm", "20 mm"],
+          ],
+        },
+      },
+      {
+        heading: "2. Why Improper Cover Damages Buildings",
+        paragraphs: [
+          "Too little cover (<15 mm) lets moisture reach steel bars; rusted steel expands up to 6 times its original volume, cracking and spalling surrounding concrete. Excessive cover (>60 mm in slabs) reduces effective structural depth and triggers surface cracking.",
+          "Never use broken brick pieces or wooden chips as spacers on site—always use factory-made cement-mortar or PVC cover blocks spaced roughly every 1 metre.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why should broken brick pieces never be used as cover blocks?",
+        a: "Clay bricks are porous and absorb water, creating a direct moisture path to the steel reinforcement.",
+      },
+    ],
+  },
+  {
+    slug: "bar-bending-schedule-bbs-basics-lap-length-hooks-crank-bars",
+    title: "Bar Bending Schedule (BBS) Basics: Lap Length, Hooks & Crank Bars",
+    excerpt:
+      "A practical introduction to Bar Bending Schedules (BBS), standard bend deductions, 90°/135° hooks, cranked slab bars, and lap length rules.",
+    categorySlug: "civil-engineering",
+    categoryName: "Civil Engineering",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-21",
+    readTime: "6 min read",
+    relatedToolSlug: "/tools/steel-weight-calculator",
+    relatedToolTitle: "Steel Weight Calculator",
+    sections: [
+      {
+        heading: "1. What a Bar Bending Schedule (BBS) Contains",
+        paragraphs: [
+          "A Bar Bending Schedule (BBS) lists every reinforcement bar mark, diameter, shape sketch, cutting length, quantity, and total weight (via D² / 162) for footings, columns, beams, and slabs. Preparing a BBS before cutting steel drastically reduces scrap.",
+        ],
+        table: {
+          headers: ["BBS Detail", "Common Rule of Thumb", "Purpose"],
+          rows: [
+            ["Bend Deduction (90° bend)", "2 × d (bar diameter)", "Accounts for steel elongation at bends"],
+            ["Stirrup Hook (135° seismic)", "10 × d (min 75 mm)", "Anchors stirrup legs inside column/beam core"],
+            ["Tension Lap Length", "45 × d to 50 × d (as per drawing)", "Transfers stress across spliced bars"],
+            ["Crank / Bent-Up Bar (45°)", "Add 0.42 × D (slab/beam depth)", "Accounts for inclined length of cranked bar"],
+          ],
+        },
+      },
+      {
+        heading: "2. Golden Rules for Lapping Steel",
+        paragraphs: [
+          "Never lap all bars at the same cross-section (stagger laps), avoid lapping in high-tension zones (like mid-span bottom of beams or column beam-joints), and always follow the structural engineer's BBS drawing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much steel wastage is normal with a proper BBS?",
+        a: "With a well-planned Bar Bending Schedule, steel cutting wastage is typically kept within 3%–5%.",
+      },
+    ],
+  },
+  {
+    slug: "soil-testing-before-house-construction-types-cost-bearing-capacity",
+    title: "Soil Testing Before House Construction: Types, Cost & Bearing Capacity",
+    excerpt:
+      "Why geotechnical soil investigation matters even for G+1 and G+2 homes, common lab/field tests (SPT), and how Safe Bearing Capacity (SBC) guides footing design.",
+    categorySlug: "civil-engineering",
+    categoryName: "Civil Engineering",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-21",
+    readTime: "5 min read",
+    relatedToolSlug: "/tools/construction-cost-calculator",
+    relatedToolTitle: "Construction Cost Calculator",
+    sections: [
+      {
+        heading: "1. Why Soil Testing Saves Money and Prevents Settlement",
+        paragraphs: [
+          "Skipping soil testing and copying a neighbour's footing size is risky: black cotton soil, filled-up plots, or high water tables can cause differential settlement and wall cracks within years. Conversely, testing hard murrum/rock often allows smaller, more economical footings.",
+        ],
+      },
+      {
+        heading: "2. Common Tests in a Residential Soil Report",
+        paragraphs: [
+          "A standard geotechnical investigation drills 1–2 boreholes (6–10 m deep for low-rise homes), performs Standard Penetration Tests (SPT), checks groundwater level, and tests Atterberg limits and shear strength to report Safe Bearing Capacity (SBC) in kN/m² or t/m².",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "When should soil testing be done?",
+        a: "Always before structural footing design begins, right after plot demarcation.",
+      },
+    ],
+  },
+  {
+    slug: "pre-slab-casting-checklist-15-points-for-engineers",
+    title: "Pre-Slab Casting Checklist: 15 Points Every Engineer Must Verify",
+    excerpt:
+      "A practical pre-pour inspection checklist covering shuttering props, slab level, steel spacing, cover blocks, electrical conduits, and vibrator readiness.",
+    categorySlug: "site-management",
+    categoryName: "Site Management",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-19",
+    updatedAt: "2026-12-21",
+    readTime: "6 min read",
+    relatedToolSlug: "/tools/concrete-calculator",
+    relatedToolTitle: "Concrete Calculator",
+    sections: [
+      {
+        heading: "1. Formwork & Shuttering Checks (Points 1–5)",
+        paragraphs: [
+          "1) Check verticality and double-bracing of steel props; 2) Verify base plates under props on soil; 3) Seal plate joints with tape to stop slurry leakage; 4) Check beam bottom levels and slab soffit diagonal; 5) Apply shuttering release oil before placing steel.",
+        ],
+      },
+      {
+        heading: "2. Reinforcement & MEP Checks (Points 6–10)",
+        paragraphs: [
+          "6) Verify main & distribution bar diameter and spacing against GFC drawing; 7) Check crank length (L/4 or L/5) and top extra bars; 8) Confirm 20 mm slab and 25 mm beam cover blocks; 9) Check binding wire ties and chairs supporting top mesh; 10) Inspect concealed electrical fan-boxes, conduit bends, and plumbing sleeves.",
+        ],
+      },
+      {
+        heading: "3. Concrete & Pour Readiness (Points 11–15)",
+        paragraphs: [
+          "11) Clean shuttering of sawdust, wire pieces, and debris; 12) Confirm cement, sand, aggregate, or RMC batch booking; 13) Test two needle vibrators (1 primary + 1 standby); 14) Keep curing bund material and tarpaulins ready; 15) Record pour start time and cube samples.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why should a standby needle vibrator be on site before pouring?",
+        a: "If the primary vibrator fails mid-pour, uncompacted concrete leads to severe honeycombing around beam and column junctions.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-material-quality-on-construction-site",
+    title: "How to Check Material Quality on Site (Cement, Sand, Aggregate & TMT Steel)",
+    excerpt:
+      "Simple, practical field quality checks that contractors and site engineers can run before accepting cement, river/M-sand, aggregate, and TMT steel deliveries.",
+    categorySlug: "site-management",
+    categoryName: "Site Management",
+    author: "ConstructionSaarthi Technical & Editorial Team",
+    publishedAt: "2026-12-20",
+    updatedAt: "2026-12-21",
+    readTime: "5 min read",
+    relatedToolSlug: "/tools",
+    relatedToolTitle: "All Free Calculators",
+    sections: [
+      {
+        heading: "1. Cement & Sand Field Checks",
+        paragraphs: [
+          "For cement, verify the manufacturing week/month stamp (<90 days old), check for lumps, and confirm uniform greenish-grey colour. For sand, run the silt test in a glass jar with water: settled silt above 6%–8% indicates excessive clay/silt that weakens mortar and concrete.",
+        ],
+      },
+      {
+        heading: "2. Coarse Aggregate & TMT Steel Checks",
+        paragraphs: [
+          "Coarse aggregate (20 mm) should be angular, clean, and free of flaky/elongated stones or dust coating. For TMT steel, verify BIS/ISI mark, grade stamp (Fe 500D / Fe 550D) embossed on the bar, absence of deep flaking rust, and weigh a 1-metre sample against D² / 162.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How can silt content in sand be checked quickly on site?",
+        a: "Shake sand and water in a clear measuring jar and let it settle for 2–3 hours; the top fine silt layer should not exceed 6%–8% of the sand height.",
+      },
+    ],
+  },
 ];

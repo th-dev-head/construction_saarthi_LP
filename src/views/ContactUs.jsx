@@ -154,6 +154,12 @@ const ContactUs = () => {
                     +91 9737321120
                   </a>
                 </div>
+                <div>
+                  <p className="font-semibold text-[#060C12]">Support Hours</p>
+                  <p className="text-[#5F5F5F]">
+                    Monday to Saturday, 10:00 AM – 6:30 PM IST
+                  </p>
+                </div>
               </div>
             </div>
 
