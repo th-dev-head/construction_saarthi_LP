@@ -28,55 +28,72 @@ const AboutUs = () => {
                 About ConstructionSaarthi
               </div>
               <h1 className="text-3xl md:text-4xl font-bold text-[#060C12]">
-                Built for Real Construction Site Workflows
+                About ConstructionSaarthi
               </h1>
               <p className="text-sm md:text-base text-[#5F5F5F] leading-relaxed">
-                ConstructionSaarthi is a construction-management platform and
-                public knowledge resource developed by{" "}
-                <strong className="text-[#2D2D2D]">TechifyHouse</strong> to help
-                contractors, builders, civil engineers, and site supervisors
-                organize daily site work and estimate material quantities.
+                <strong className="text-[#2D2D2D]">ConstructionSaarthi</strong>{" "}
+                is an Indian civil engineering knowledge base, estimation
+                toolkit, and digital site-management platform developed by{" "}
+                <strong className="text-[#2D2D2D]">TechifyHouse</strong> for
+                civil contractors, site engineers, quantity surveyors, builders,
+                and homeowners.
+              </p>
+              <p className="text-sm md:text-base text-[#5F5F5F] leading-relaxed">
+                Across residential and commercial construction sites in India,
+                projects frequently suffer from three preventable problems:
+                inaccurate material estimation, inconsistent site supervision,
+                and unexpected budget overruns caused by thumb-rule guesswork.
+                We started ConstructionSaarthi to replace rough guesses with
+                transparent, IS-code aligned calculations and practical field
+                guides.
               </p>
             </div>
 
             <section className="space-y-3">
               <h2 className="text-2xl font-bold text-[#060C12]">
-                The Problem We Aim to Solve
+                What We Build & Publish
               </h2>
-              <p className="text-[#5F5F5F] leading-relaxed">
-                On many active construction sites, project updates, material
-                logs, labour attendance, expenses, and quantity calculations are
-                scattered across paper registers, messaging apps, and
-                disconnected spreadsheets. ConstructionSaarthi brings site
-                tracking into a single structured workspace while offering free
-                educational guides and estimation calculators that anyone can use
-                without signing up.
-              </p>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-2xl font-bold text-[#060C12]">
-                What We Offer
-              </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="bg-[#F9F6F3] rounded-xl p-5 border border-[#E9E2D8]">
                   <h3 className="font-semibold text-[#060C12] mb-2">
-                    ConstructionSaarthi App & Platform
+                    1. Free Engineering & Material Calculators
                   </h3>
                   <p className="text-sm text-[#5F5F5F] leading-relaxed">
-                    Tools for project tracking, daily progress reports, site
-                    photos, labour attendance, finance entries, and vendor
-                    records for construction teams.
+                    Our{" "}
+                    <Link href="/tools" className="text-[#B02E0C] hover:underline">
+                      free calculators
+                    </Link>{" "}
+                    provide instant, zero-signup estimates for Concrete Volume
+                    (M10–M25), TMT Steel Weight (D²/162), Brickwork & Mortar,
+                    Wall Plastering, and Residential Costing—accounting for 1.54
+                    concrete dry volume, 1.33 mortar dry volume, and 3%–5% site
+                    wastage.
                   </p>
                 </div>
                 <div className="bg-[#F9F6F3] rounded-xl p-5 border border-[#E9E2D8]">
                   <h3 className="font-semibold text-[#060C12] mb-2">
-                    Public Resources & Calculators
+                    2. Practical Civil Engineering Guides
                   </h3>
                   <p className="text-sm text-[#5F5F5F] leading-relaxed">
-                    Free, deterministic calculators for concrete, steel weight,
-                    bricks, plaster, and cost estimation, paired with practical
-                    step-by-step construction guides.
+                    Our{" "}
+                    <Link href="/resources" className="text-[#B02E0C] hover:underline">
+                      resources library
+                    </Link>{" "}
+                    covers Construction Basics, Material Estimation,
+                    Construction Cost, Civil Engineering, and Site Management—referencing
+                    BIS standards including IS 456:2000, IS 269, IS 1489, IS
+                    1786, and IS 1200.
+                  </p>
+                </div>
+                <div className="bg-[#F9F6F3] rounded-xl p-5 border border-[#E9E2D8]">
+                  <h3 className="font-semibold text-[#060C12] mb-2">
+                    3. Digital Site Management Platform
+                  </h3>
+                  <p className="text-sm text-[#5F5F5F] leading-relaxed">
+                    ConstructionSaarthi helps Indian contractors track daily
+                    progress reports (DPR), labour attendance, material
+                    inward/outward registers, site photos, and multi-site
+                    finances from one structured workspace.
                   </p>
                 </div>
               </div>
@@ -86,21 +103,27 @@ const AboutUs = () => {
               <h2 className="text-2xl font-bold text-[#060C12]">
                 Our Editorial & Calculation Standards
               </h2>
-              <p className="text-[#5F5F5F] leading-relaxed">
-                Every guide and calculator methodology published in our{" "}
-                <Link
-                  href="/resources"
-                  className="text-[#B02E0C] font-medium hover:underline"
-                >
-                  Construction Resources
-                </Link>{" "}
-                section explains its exact formulas, unit conversions, and
-                standard Indian civil engineering assumptions (aligned with IS
-                456:2000, IS 1200, and IS 1786 practices). All calculations are
-                intended for planning and indicative estimation purposes and
-                should be verified against approved structural drawings and local
-                site conditions.
-              </p>
+              <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#5F5F5F] leading-relaxed">
+                <li>
+                  <strong className="text-[#2D2D2D]">Formula Transparency:</strong>{" "}
+                  Every tool explains the exact mathematical formula and
+                  assumptions behind the output so site engineers can verify
+                  numbers manually.
+                </li>
+                <li>
+                  <strong className="text-[#2D2D2D]">Real Market Context:</strong>{" "}
+                  Cost guides reflect realistic material rates (cement, steel,
+                  river/M-sand, bricks/AAC blocks) and labour structures across
+                  Gujarat and India.
+                </li>
+                <li>
+                  <strong className="text-[#2D2D2D]">IS-Code Alignment:</strong>{" "}
+                  Articles and calculations align with standard Indian civil
+                  engineering practices (IS 456:2000, IS 1200, and IS 1786) and
+                  include clear caveats that outputs are for preliminary
+                  estimation rather than structural design approval.
+                </li>
+              </ul>
             </section>
 
             <section className="space-y-3 bg-[#F9F6F3] rounded-xl p-6 border border-[#E9E2D8]">

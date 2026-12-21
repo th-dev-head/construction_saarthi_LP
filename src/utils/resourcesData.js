@@ -628,55 +628,95 @@ export const ARTICLES = [
     slug: "types-of-cement-in-india-opc-43-opc-53-vs-ppc",
     title: "Types of Cement in India: OPC 43, OPC 53 vs PPC – Complete Site Guide",
     excerpt:
-      "Compare OPC 43, OPC 53, and PPC cement grades by IS code, setting time, heat of hydration, and ideal site applications for slabs, plaster, and foundations.",
+      "Compare OPC 43, OPC 53, and PPC cement grades by BIS standards, 3/7/28-day strength gain, heat of hydration, cost savings, and field quality tests.",
     categorySlug: "construction-basics",
     categoryName: "Construction Basics",
     author: "ConstructionSaarthi Technical & Editorial Team",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-21",
-    readTime: "6 min read",
+    readTime: "8 min read",
     relatedToolSlug: "/tools/concrete-calculator",
     relatedToolTitle: "Concrete Calculator",
     sections: [
       {
-        heading: "1. What 43 and 53 Mean in OPC Cement",
+        heading: "1. What Do OPC 43, OPC 53, and PPC Mean?",
         paragraphs: [
-          "Selecting the right grade of cement is one of the most important decisions on a residential or commercial site. OPC stands for Ordinary Portland Cement, and the number (43 or 53) represents the minimum compressive strength in MPa (Megapascals) after 28 days of curing under Bureau of Indian Standards (BIS) testing.",
-          "OPC 43 Grade (IS 269) reaches a minimum 43 MPa at 28 days, whereas OPC 53 Grade (IS 269) reaches 53 MPa and gains early strength faster, making it common for structural RCC pours where faster formwork stripping is planned.",
+          "Walking into a building material supplier's shop in India, you will usually be offered three main cement options: OPC 43, OPC 53, and PPC. Many homeowners assume that '53 Grade' is automatically better for every part of the house because 53 is a bigger number than 43. On a real construction site, however, using OPC 53 for wall plastering often causes hairline shrinkage cracks, while using PPC for fast-track precast work slows down deshuttering.",
+          "OPC (Ordinary Portland Cement) is pure clinker ground with 3%–5% gypsum. OPC 43 (IS 269:2015) achieves a minimum 43 MPa compressive strength at 28 days, whereas OPC 53 (IS 269:2015) reaches 53 MPa with very fast early strength gain at 3 and 7 days.",
+          "PPC (Portland Pozzolana Cement – IS 1489 Part 1) is made by intergrinding OPC clinker with 15% to 35% pozzolanic material (primarily fly ash). It gains early strength slightly slower than OPC 53, but its long-term strength (56–90 days) and chemical durability surpass OPC.",
         ],
       },
       {
-        heading: "2. What Is PPC Cement (IS 1489)?",
+        heading: "2. Strength Gain Timeline (MPa Comparison)",
         paragraphs: [
-          "PPC (Portland Pozzolana Cement) is produced by blending OPC clinker with 15%–35% pozzolanic material such as fly ash. Although its 3-day and 7-day early strength is slightly slower than OPC 53, its long-term strength, lower heat of hydration, and resistance to hairline cracking and sulphate attack are superior.",
+          "Understanding when each cement develops compressive strength helps contractors schedule formwork removal and curing safely:",
         ],
         table: {
-          headers: ["Feature", "OPC 43", "OPC 53", "PPC"],
+          headers: ["Curing Age", "OPC 43 (Min MPa)", "OPC 53 (Min MPa)", "PPC (Min MPa)"],
           rows: [
-            ["IS Standard", "IS 269:2015", "IS 269:2015", "IS 1489 (Part 1)"],
-            ["Initial Setting Time", "30 minutes (min)", "30 minutes (min)", "30 minutes (min)"],
-            ["Early Strength (7 Days)", "Medium", "High", "Moderate"],
-            ["Heat of Hydration", "Moderate", "High (higher shrinkage risk)", "Low (fewer thermal cracks)"],
-            ["Best Used For", "Brickwork, plaster, flooring", "RCC slabs, beams, columns", "Plaster, brickwork, foundations, slabs"],
+            ["3 Days", "23 MPa", "27 MPa", "16 MPa"],
+            ["7 Days", "33 MPa", "37 MPa", "22 MPa"],
+            ["28 Days", "43 MPa", "53 MPa", "33 MPa (often reaches 45–50+ MPa in practice)"],
+            ["90 Days", "Stabilizes", "Stabilizes", "Continues gaining strength via pozzolanic reaction"],
           ],
         },
       },
       {
-        heading: "3. Practical Site Recommendations & Freshness Checks",
+        heading: "3. Head-to-Head Comparison for Site Selection",
         paragraphs: [
-          "Use OPC 53 for structural RCC elements when early deshuttering (7–14 days) is required, or PPC when 14-day curing is assured. For plastering and masonry, always prefer PPC or OPC 43—avoid OPC 53 in plaster because its higher heat of hydration increases shrinkage cracks.",
-          "Before using any batch on site, check the W/M/Y (Week/Month/Year) print on the bag. Avoid using cement older than 90 days without lab re-testing, and run simple lump and float checks on stored bags.",
+          "Each cement type behaves differently in terms of heat generation, mortar workability, watertightness, and bag price:",
+        ],
+        table: {
+          headers: ["Parameter", "OPC 43", "OPC 53", "PPC"],
+          rows: [
+            ["Heat of Hydration", "Moderate", "Very High", "Low"],
+            ["Risk of Shrinkage Cracks", "Medium", "High (if curing is missed)", "Very Low"],
+            ["Workability / Smoothness", "Good", "Stiff", "Excellent (buttery finish)"],
+            ["Watertightness / Durability", "Moderate", "Moderate", "High (dense microstructure)"],
+            ["Deshuttering Speed", "Normal", "Fastest", "Slower (keep props longer)"],
+            ["Price per 50 kg Bag", "Mid-range", "Highest", "₹15–₹30 cheaper per bag"],
+          ],
+        },
+      },
+      {
+        heading: "4. Where to Use Which Cement (Room-by-Room Site Guide)",
+        paragraphs: [
+          "Foundations, Footings & Underground Water Tanks: Use PPC. Groundwater contains sulphates and chlorides that attack OPC; fly ash in PPC reacts with free lime Ca(OH)₂ to seal microscopic concrete pores.",
+          "RCC Columns, Beams & Slabs: Use OPC 53 if the contractor follows a strict schedule and needs faster deshuttering (provided 10–14 days of continuous water curing is guaranteed), or use PPC for residential G+1 / G+2 homes where long-term durability and crack resistance matter more than saving 2 days of shuttering.",
+          "Brickwork, Wall Plastering & Flooring Screed: Always prefer PPC or OPC 43. PPC gives smoother mortar workability, sticks better to vertical walls with less rebound waste, and minimizes thermal shrinkage cracks.",
+        ],
+      },
+      {
+        heading: "5. Worked Example: Cost Savings on a 1,000 Sq. Ft. Home",
+        paragraphs: [
+          "A typical 1,000 sq. ft. ground-floor house consumes roughly 400 bags of cement across foundation, RCC, brickwork, and plaster.",
+          "If you use OPC 53 everywhere at ₹400/bag: 400 × ₹400 = ₹1,60,000. Instead, if you use OPC 53 for RCC (180 bags @ ₹400 = ₹72,000) and PPC for brickwork, plaster & PCC (220 bags @ ₹375 = ₹82,500), your total is ₹1,54,500—saving ₹5,500 while actually improving plaster finish and reducing wall cracks.",
+        ],
+      },
+      {
+        heading: "6. 4 Quick Field Tests & Proper Site Storage Rules",
+        paragraphs: [
+          "1) Date of Packing (W/M/Y): Check the week/month stamp printed on the bag side. Cement loses roughly 20% strength after 3 months and 30% after 6 months—never use cement older than 90 days for RCC. 2) Temperature Test: Put your hand inside an open bag; fresh cement feels cool, whereas warm cement indicates moisture hydration has already begun. 3) Rub Test: It should feel smooth like talcum powder, not gritty. 4) Float Test: Fresh cement floats briefly on clean water before sinking without an oily film.",
+          "For storage, stack bags on wooden pallets at least 150–200 mm above floor level and 300 mm away from walls, never stack more than 10 bags high, and follow FIFO (First In, First Out).",
         ],
       },
     ],
     faqs: [
       {
-        q: "Can PPC cement be used for RCC roof slabs?",
-        a: "Yes. PPC is widely used for residential RCC slabs provided proper water curing is maintained for at least 14 days.",
+        q: "Can I mix OPC 53 and PPC in the same concrete batch?",
+        a: "No. Never mix two different cement types or brands in the same structural pour—setting times and shrinkage rates differ.",
       },
       {
-        q: "Why should OPC 53 be avoided for wall plaster?",
-        a: "OPC 53 generates higher heat of hydration during setting, which can cause hairline shrinkage cracks in thin plaster layers.",
+        q: "Is PPC weaker than OPC 53?",
+        a: "Only at 3–7 days. By 28–56 days, PPC reaches comparable strength and offers higher long-term durability against water seepage and corrosion.",
+      },
+      {
+        q: "Which cement is best for roof slab waterproofing?",
+        a: "PPC combined with an integral waterproofing admixture (IS 2645) gives the densest, least permeable slab.",
+      },
+      {
+        q: "How long should PPC concrete slabs be cured?",
+        a: "Minimum 14 days of continuous ponding/curing (compared to 10 days for OPC) because pozzolanic reactions need moisture to build strength.",
       },
     ],
   },
@@ -732,44 +772,66 @@ export const ARTICLES = [
   },
   {
     slug: "water-cement-ratio-explained-why-extra-water-weakens-concrete",
-    title: "Water-Cement Ratio Explained: Why Extra Water Weakens Concrete",
+    title: "Water-Cement Ratio Explained: IS 456 Limits, Slump Test & Strength Impact",
     excerpt:
-      "Understand how water-cement (w/c) ratio controls concrete strength, workability, and durability, and why adding extra water on site ruins RCC quality.",
+      "Understand how water-cement (w/c) ratio controls concrete strength, IS 456 Table 5 limits, sand moisture adjustment, and slump testing on site.",
     categorySlug: "construction-basics",
     categoryName: "Construction Basics",
     author: "ConstructionSaarthi Technical & Editorial Team",
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-21",
-    readTime: "5 min read",
+    readTime: "7 min read",
     relatedToolSlug: "/tools/concrete-calculator",
     relatedToolTitle: "Concrete Calculator",
     sections: [
       {
-        heading: "1. What Is the Water-Cement Ratio?",
+        heading: "1. What Is the Water-Cement (W/C) Ratio?",
         paragraphs: [
-          "The water-cement (w/c) ratio is the ratio of the weight of water to the weight of cement used in a concrete mix. Chemically, cement requires roughly 0.23 to 0.25 parts water by weight for complete hydration, plus extra water for workability—typically bringing practical w/c ratios to 0.45–0.55.",
+          "If you watch concrete mixing on a typical Indian residential site, you will often hear masons telling the mixer operator to add more water so the mix flows easily. While extra water makes concrete easy to pour and spread, it is the single biggest reason for weak slabs, honeycombing, and early roof leakage.",
+          "The Water-Cement Ratio is the ratio of the weight of water to the weight of cement used in a mix (since 1 litre of water weighs 1 kg, litres = kg). Chemically, 1 bag of cement (50 kg) needs only ~11.5 litres for hydration plus ~7–10 litres to lubricate sand and aggregate. Anything beyond 22–25 litres per 50 kg bag creates microscopic water pockets that evaporate later, leaving empty pores inside the concrete.",
         ],
       },
       {
-        heading: "2. Why Adding Extra Water at the Mixer Is Harmful",
+        heading: "2. Maximum Water-Cement Ratio Limits (IS 456:2000, Table 5)",
         paragraphs: [
-          "Site crews often ask for extra water to make concrete flow faster around congested steel. Excess water that is not consumed by hydration eventually evaporates, leaving behind microscopic capillary pores.",
-          "These pores sharply reduce 28-day compressive strength, increase surface dusting and honeycombing, and allow moisture and chlorides to reach reinforcement steel.",
+          "Increasing W/C from 0.45 to 0.60 can drop compressive strength by 30% to 40%, while excess water rises to the top surface (bleeding) and creates a weak, dusty top crust:",
         ],
         table: {
-          headers: ["Typical W/C Ratio", "Effect on Concrete", "Recommended Practice"],
+          headers: ["Exposure Condition", "Min Grade (RCC)", "Max W/C Ratio (RCC)", "Max Water / 50 kg Bag"],
           rows: [
-            ["0.40 – 0.45", "High strength, low permeability", "Use approved superplasticizer if higher flow is needed"],
-            ["0.45 – 0.50", "Balanced strength & workability for M20–M25", "Standard residential RCC with vibrator compaction"],
-            ["Above 0.60", "Segregation, bleeding, weak porous concrete", "Avoid on structural RCC pours"],
+            ["Mild (Internal residential)", "M20", "0.55", "27.5 Litres"],
+            ["Moderate (External / Rain)", "M20 / M25", "0.50", "25.0 Litres"],
+            ["Severe (Coastal / Chemicals)", "M30", "0.45", "22.5 Litres"],
+            ["Very Severe", "M35", "0.45", "22.5 Litres"],
           ],
         },
+      },
+      {
+        heading: "3. Worked Example: Exact Water for 1 Bag M20 Concrete",
+        paragraphs: [
+          "Suppose you are casting an RCC slab with M20 grade (1:1.5:3) and a target W/C ratio of 0.48: Cement = 50 kg, Total Water = 0.48 × 50 = 24 Litres.",
+          "Sand Moisture Adjustment: If river sand is damp (say 4% moisture in ~75 kg of sand per bag = 3 Litres of water already inside the sand), subtract that from your bucket: Net Water to Add in Mixer = 24 − 3 = 21 Litres. Always use a calibrated 20–25 litre measuring bucket at the mixer instead of a running hose pipe.",
+        ],
+      },
+      {
+        heading: "4. Checking Workability Without Ruining Strength (Slump Test)",
+        paragraphs: [
+          "Use a standard 300 mm Slump Cone instead of guessing by eye: RCC slabs & beams typically target 75–100 mm slump, while RCC columns target 75–125 mm. If higher flow is needed around congested steel, use an approved superplasticizer admixture (150–250 ml per 50 kg bag) instead of extra water.",
+        ],
       },
     ],
     faqs: [
       {
-        q: "How many litres of water are used per 50 kg cement bag?",
-        a: "At a 0.45–0.50 w/c ratio, roughly 22.5 to 25 litres of water are needed per 50 kg bag, adjusted for sand moisture content.",
+        q: "How many litres of water per bag of cement for M20 concrete?",
+        a: "Keep total water strictly between 22.5 and 25 litres per 50 kg bag (including moisture already present in damp sand).",
+      },
+      {
+        q: "Why does concrete bleed water on top of the slab?",
+        a: "Excess water-cement ratio or over-vibration pushes free water upward, weakening the top surface.",
+      },
+      {
+        q: "Does adding more cement fix extra water?",
+        a: "Only if the W/C ratio stays constant. Simply dumping water without extra cement ruins the mix.",
       },
     ],
   },
@@ -938,40 +1000,68 @@ export const ARTICLES = [
   },
   {
     slug: "1000-sq-ft-house-construction-cost-breakdown",
-    title: "1,000 Sq. Ft. House Construction Cost Breakdown (Stage-Wise Budget)",
+    title: "1,000 Sq. Ft. House Construction Cost Breakdown in India (2026 Stage-Wise Budget)",
     excerpt:
-      "Understand how a 1,000 sq. ft. residential construction budget splits across excavation, RCC structure, brickwork, plaster, flooring, MEP, and painting.",
+      "Understand how a 1,000 sq. ft. residential construction budget splits across economy, standard, and premium tiers, 10 stages, material quantities, and hidden costs.",
     categorySlug: "construction-cost",
     categoryName: "Construction Cost",
     author: "ConstructionSaarthi Technical & Editorial Team",
     publishedAt: "2026-12-15",
     updatedAt: "2026-12-21",
-    readTime: "6 min read",
+    readTime: "7 min read",
     relatedToolSlug: "/tools/construction-cost-calculator",
     relatedToolTitle: "Construction Cost Calculator",
     sections: [
       {
-        heading: "1. Stage-Wise Percentage Allocation",
+        heading: "1. Cost Summary by Finish Tier (1,000 Sq. Ft.)",
         paragraphs: [
-          "Regardless of your city's exact rate per sq. ft., residential RCC construction budgets follow fairly consistent stage-wise proportions. Knowing these percentages helps you plan cash flow before each milestone.",
+          "Planning a 1,000 sq. ft. ground-floor house is one of the most common residential milestones for Indian families. In 2026, constructing a standard-quality 1,000 sq. ft. home in Tier-2/Tier-3 Indian cities (including Gujarat) typically ranges between ₹17.5 Lakhs and ₹21 Lakhs (₹1,750 to ₹2,100 per sq. ft.), excluding land and external boundary works.",
         ],
         table: {
-          headers: ["Construction Stage", "Indicative Budget Share", "Key Items Included"],
+          headers: ["Quality Tier", "Indicative Rate / Sq. Ft.", "Total Budget (1,000 Sq. Ft.)", "Best Suited For"],
           rows: [
-            ["Substructure (Foundation & Plinth)", "12% – 15%", "Excavation, PCC, footings, plinth beam, backfilling"],
-            ["Superstructure (Columns, Beams, Slab, Walls)", "28% – 32%", "RCC frame, shuttering, brickwork/AAC masonry"],
-            ["Plastering & Waterproofing", "8% – 10%", "Internal/external plaster, bathroom & terrace waterproofing"],
-            ["Flooring, Doors & Windows", "18% – 22%", "Tiles/granite, main door, flush doors, UPVC/aluminium windows"],
-            ["MEP (Plumbing, Electrical, Sanitary)", "14% – 16%", "Concealed conduits, wiring, switches, CPVC/SWR pipes, fittings"],
-            ["Painting & Misc. Overheads", "8% – 10%", "Putty, primer, interior/exterior emulsion, site cleaning"],
+            ["Economy / Basic", "₹1,500 – ₹1,650", "₹15.0 – ₹16.5 Lakhs", "Rental units, budget semi-urban homes"],
+            ["Standard / Mid-Range", "₹1,750 – ₹2,100", "₹17.5 – ₹21.0 Lakhs", "Family homes with branded vitrified tiles"],
+            ["Premium / Luxury", "₹2,350 – ₹3,000+", "₹23.5 – ₹30.0+ Lakhs", "Custom elevation, UPVC/wood frames, premium finish"],
           ],
         },
+      },
+      {
+        heading: "2. Stage-Wise Budget Breakdown (Standard Tier: ₹19,00,000)",
+        paragraphs: [
+          "Knowing how funds distribute across each milestone helps homeowners and contractors plan cash flow smoothly:",
+        ],
+        table: {
+          headers: ["Construction Stage", "% Share", "Estimated Cost (₹)", "Key Items Included"],
+          rows: [
+            ["1. Foundation & Plinth", "12%", "₹2,28,000", "Excavation, PCC, footing RCC, plinth beam, anti-termite"],
+            ["2. Superstructure (RCC + Masonry)", "28%", "₹5,32,000", "Columns, slab casting, brickwork/AAC, lintels"],
+            ["3. Plastering & Waterproofing", "8%", "₹1,52,000", "Internal/external plaster, bathroom & terrace waterproofing"],
+            ["4. Flooring & Wall Tiling", "11%", "₹2,09,000", "Vitrified tiles, bathroom dado, granite kitchen platform"],
+            ["5. Doors, Windows & Grills", "9%", "₹1,71,000", "Main door, flush doors, aluminium/UPVC windows, MS grill"],
+            ["6. Plumbing & Sanitaryware", "7%", "₹1,33,000", "CPVC/UPVC pipes, overhead tank, taps, sanitary fittings"],
+            ["7. Electrical & Wiring", "6%", "₹1,14,000", "Concealed conduits, copper wiring, MCB box, switches"],
+            ["8. Painting & Putty", "5%", "₹95,000", "2 coats putty, primer, interior & exterior emulsion"],
+            ["9. Contingency & Site Overheads", "14%", "₹2,66,000", "Elevation detailing, minor variations, price buffer"],
+          ],
+        },
+      },
+      {
+        heading: "3. Indicative Major Material Quantities & Hidden Exclusions",
+        paragraphs: [
+          "For a 1,000 sq. ft. ground-floor RCC home, indicative quantities are roughly: Cement ~400–450 bags, TMT Steel ~3.5–4.0 metric tonnes, Bricks ~20,000–22,000 traditional bricks (or ~2,400 AAC blocks), Sand ~1,800–2,000 cft, and Aggregate ~1,200–1,400 cft.",
+          "Always confirm whether your contractor's per-sq.-ft. rate excludes municipal plan approvals, architect fees (₹40,000–₹1,20,000), borewell, underground sump, compound wall, and modular kitchen/wardrobes.",
+        ],
       },
     ],
     faqs: [
       {
-        q: "Does this breakdown include land or modular furniture?",
-        a: "No. Stage-wise percentages apply strictly to civil structure, MEP, and standard building finishes.",
+        q: "How long does it take to build a 1,000 sq. ft. house?",
+        a: "Typically 5 to 7 months from excavation to handover, depending on monsoon and material availability.",
+      },
+      {
+        q: "Should I choose a Labour Contract or Turnkey Contract?",
+        a: "A labour-only contract saves 10%–12% if you can personally buy materials and supervise daily; a turnkey contract is better if you want a fixed specification price.",
       },
     ],
   },
@@ -979,44 +1069,78 @@ export const ARTICLES = [
     slug: "clear-cover-in-rcc-is-456-guide",
     title: "Clear Cover in RCC: Minimum Cover for Slab, Beam, Column & Footing (IS 456:2000)",
     excerpt:
-      "Learn minimum nominal concrete cover values under IS 456:2000 for slabs, beams, columns, and footings, and why proper cover blocks prevent steel corrosion.",
+      "Learn minimum nominal concrete cover values under IS 456:2000, effective depth worked examples, cover block spacing, and site mistakes that cause steel corrosion.",
     categorySlug: "civil-engineering",
     categoryName: "Civil Engineering",
     author: "ConstructionSaarthi Technical & Editorial Team",
     publishedAt: "2026-12-16",
     updatedAt: "2026-12-21",
-    readTime: "5 min read",
+    readTime: "8 min read",
     relatedToolSlug: "/tools/concrete-calculator",
     relatedToolTitle: "Concrete Calculator",
     sections: [
       {
-        heading: "1. What Is Clear Cover in RCC?",
+        heading: "1. What Is Clear Cover (Nominal Cover) vs Effective Cover?",
         paragraphs: [
-          "Clear cover (nominal cover) is the distance between the outer face of the concrete and the nearest surface of the steel reinforcement bar—including stirrups and links. Adequate cover protects TMT bars from moisture, oxygen, rusting, and fire.",
+          "On almost every residential construction site in India, steel reinforcement bars are tied inside formwork—yet one small detail often decides whether the building lasts 60 years or develops concrete spalling within 8 years: Clear Cover.",
+          "Clear cover (termed Nominal Cover in IS 456:2000) is the minimum perpendicular distance between the outer exposed surface of the concrete and the nearest surface of any reinforcing steel bar—including stirrups, ties, or links (not just main longitudinal bars).",
+          "Effective Cover is the distance from the concrete face to the centroid of the main longitudinal bar: Effective Cover = Clear Cover + Stirrup Diameter + (Main Bar Diameter / 2).",
+        ],
+      },
+      {
+        heading: "2. Why Clear Cover Is Critical for RCC Durability",
+        paragraphs: [
+          "1) Corrosion Protection: Concrete is naturally alkaline (pH ~12.5–13), forming a passive protective film around TMT steel. Adequate cover stops rainwater, humidity, and chlorides from breaking that layer. 2) Fire Resistance: Concrete acts as a thermal shield during a fire so steel does not heat up rapidly. 3) Proper Compaction: Space around bars allows 20 mm coarse aggregate and slurry to flow smoothly during vibration, preventing honeycombing.",
+        ],
+      },
+      {
+        heading: "3. Minimum Nominal Cover as per IS 456:2000 (Clause 26.4)",
+        paragraphs: [
+          "Use the following IS 456:2000 minimum nominal cover requirements based on exposure severity (note: for bars up to 12 mm in Mild exposure, IS 456 allows 5 mm reduction in slabs, though 20 mm is standard site practice):",
         ],
         table: {
-          headers: ["Structural Member", "Mild Exposure (Internal)", "Moderate Exposure (External/Coastal)", "Typical Cover Block"],
+          headers: ["Structural Member", "Mild Exposure", "Moderate Exposure", "Severe Exposure", "Standard Site Block"],
           rows: [
-            ["RCC Slab", "20 mm", "30 mm", "20 mm"],
-            ["RCC Beam", "25 mm", "30 mm", "25 mm"],
-            ["RCC Column", "40 mm", "40 mm", "40 mm"],
-            ["Footing / Foundation", "50 mm", "50 mm (75 mm on soil)", "50 mm"],
-            ["Staircase", "15–20 mm", "30 mm", "20 mm"],
+            ["RCC Slab", "20 mm", "30 mm", "45 mm", "20 mm (25–30 mm coastal)"],
+            ["RCC Beam", "25 mm", "30 mm", "45 mm", "25 mm"],
+            ["RCC Column", "40 mm", "40 mm", "45 mm", "40 mm"],
+            ["Footing / Foundation", "50 mm", "50 mm", "50 mm (75 mm on soil)", "50 mm"],
+            ["Staircase Waist Slab", "15–20 mm", "30 mm", "45 mm", "20 mm"],
+            ["Retaining Wall / Sump", "25–30 mm", "40 mm", "45 mm", "40 mm"],
           ],
         },
       },
       {
-        heading: "2. Why Improper Cover Damages Buildings",
+        heading: "4. Worked Examples: Effective Depth & Cover Block Count",
         paragraphs: [
-          "Too little cover (<15 mm) lets moisture reach steel bars; rusted steel expands up to 6 times its original volume, cracking and spalling surrounding concrete. Excessive cover (>60 mm in slabs) reduces effective structural depth and triggers surface cracking.",
-          "Never use broken brick pieces or wooden chips as spacers on site—always use factory-made cement-mortar or PVC cover blocks spaced roughly every 1 metre.",
+          "Example 1 (Effective Depth): In a 125 mm (5-inch) slab with 20 mm clear cover and 10 mm main bars, Effective Cover = 20 + 5 = 25 mm, so Effective Depth (d) = 125 − 25 = 100 mm. If labour mistakenly places 45 mm cover blocks, effective depth drops to 75 mm—reducing bending strength by nearly 44% (since moment capacity scales with d²).",
+          "Example 2 (Cover Block Count for 1,000 Sq. Ft. Slab): 1,000 sq. ft. ≈ 93 m². At 1 cover block per m² plus 15% extra along beam junctions, order ~110 slab cover blocks (20 mm) and ~140–150 beam cover blocks (25 mm).",
+        ],
+      },
+      {
+        heading: "5. 5 Common Site Mistakes & Best Cover Block Types",
+        paragraphs: [
+          "Avoid these frequent site errors: 1) Using porous broken red brick pieces (they wick moisture directly to steel); 2) Using wooden chips or loose stones that slip during vibration; 3) Forgetting side cover blocks inside column boxes; 4) Letting workers flatten top crank bars by not providing 10 mm/12 mm steel chairs at 1 m spacing; 5) Mixing up 20 mm slab blocks with 40 mm column blocks.",
+          "Always use factory-made precast cement-mortar (1:2 or 1:3) cover blocks cured for 7 days, or PVC wheel cover blocks clipped onto column stirrups.",
         ],
       },
     ],
     faqs: [
       {
-        q: "Why should broken brick pieces never be used as cover blocks?",
-        a: "Clay bricks are porous and absorb water, creating a direct moisture path to the steel reinforcement.",
+        q: "What is the standard clear cover for a house column?",
+        a: "40 mm as per IS 456:2000, regardless of whether the building is in a mild or moderate zone.",
+      },
+      {
+        q: "When is 75 mm cover required in footings?",
+        a: "If concrete is poured directly onto excavated soil without a PCC levelling bed, IS 456 requires 75 mm cover. Over a 100 mm PCC bed, 50 mm cover is sufficient.",
+      },
+      {
+        q: "Should clear cover be measured from the main bar or the stirrup?",
+        a: "Always from the outermost steel, which is the stirrup or lateral tie in beams and columns.",
+      },
+      {
+        q: "What if steel is visible after removing shuttering?",
+        a: "Clean loose concrete immediately, apply an anti-corrosion zinc-rich primer on the exposed bar, and patch with polymer-modified repair mortar (never plain cement slurry).",
       },
     ],
   },
