@@ -161,6 +161,31 @@ const ContactUs = () => {
                   </p>
                 </div>
               </div>
+
+              <div className="space-y-2.5 text-xs text-[#5F5F5F] border-t border-[#E9E2D8] pt-5 leading-relaxed">
+                <p className="font-semibold text-sm text-[#060C12]">
+                  Common Reasons to Reach Out
+                </p>
+                <p>
+                  <strong className="text-[#2D2D2D]">Calculator Feedback:</strong>{" "}
+                  Need a specific brick size, regional unit (brass, m³, sq. ft.),
+                  or custom concrete grade added? Let us know.
+                </p>
+                <p>
+                  <strong className="text-[#2D2D2D]">Site Demo & Early Access:</strong>{" "}
+                  Contractors and builders managing multiple sites can request a
+                  live walkthrough of our project tracking tools.
+                </p>
+                <p>
+                  <strong className="text-[#2D2D2D]">Technical Corrections:</strong>{" "}
+                  Civil engineers and educators can connect with our editorial
+                  team for formula or IS-code suggestions.
+                </p>
+                <p className="pt-1 italic">
+                  We aim to respond to all emails and form submissions within 24
+                  business hours.
+                </p>
+              </div>
             </div>
 
             {/* Contact Form */}
