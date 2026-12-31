@@ -65,6 +65,11 @@ const Footer = () => {
             </h3>
             <ul className="space-y-2 text-sm text-[#5F5F5F]">
               <li>
+                <Link href="/features" className="hover:text-[#B02E0C] transition">
+                  Platform Features
+                </Link>
+              </li>
+              <li>
                 <Link href="/about-us" className="hover:text-[#B02E0C] transition">
                   About Us
                 </Link>
