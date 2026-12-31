@@ -23,6 +23,8 @@ dist-ssr
 *.sw?
 
 # .env
+.env*
+!.env.example
 .env.*.local
 config.bat
 
