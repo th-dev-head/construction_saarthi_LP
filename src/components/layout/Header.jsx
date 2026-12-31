@@ -27,6 +27,7 @@ const Header = () => {
 
   const navItems = [
     { label: "Home", path: "/" },
+    { label: "Features", path: "/features" },
     { label: "Resources", path: "/resources" },
     { label: "Free Tools", path: "/tools" },
     { label: "About Us", path: "/about-us" },
@@ -37,6 +38,8 @@ const Header = () => {
   React.useEffect(() => {
     if (pathname === "/") {
       setActiveItem("Home");
+    } else if (pathname.startsWith("/features")) {
+      setActiveItem("Features");
     } else if (pathname.startsWith("/resources")) {
       setActiveItem("Resources");
     } else if (pathname.startsWith("/tools")) {
